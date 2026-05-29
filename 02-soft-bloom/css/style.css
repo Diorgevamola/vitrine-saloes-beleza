@@ -1096,3 +1096,74 @@ textarea:focus-visible {
   .reveal { opacity: 1; transform: none; }
   .hero [data-anim], .hero-visual { opacity: 1; }
 }
+
+/* ===========================================================
+   ÍCONES SVG (substituem emojis) + ACABAMENTO PROFISSIONAL
+   =========================================================== */
+
+/* Traço padrão dos ícones de linha */
+.ico-svg {
+  width: 24px;
+  height: 24px;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  flex-shrink: 0;
+}
+.ico-svg--fill { fill: currentColor; stroke: none; }
+
+/* Chips de ícone das seções */
+.servico-icone { color: var(--terracota-escuro); }
+.servico-icone .ico-svg { width: 30px; height: 30px; }
+
+.cat-icone { color: var(--terracota-escuro); }
+.cat-icone .ico-svg { width: 28px; height: 28px; }
+
+.valor-icone {
+  width: 70px; height: 70px;
+  border-radius: 50%;
+  background: var(--rosa-claro);
+  display: grid; place-items: center;
+  margin: 0 auto 20px;
+  color: var(--terracota-escuro);
+}
+.valor-card:nth-child(2) .valor-icone { background: var(--salvia-soft); }
+.valor-card:nth-child(3) .valor-icone { background: #F6E3D7; }
+.valor-icone .ico-svg { width: 30px; height: 30px; }
+
+.info-icone { color: var(--terracota-escuro); }
+.info-icone .ico-svg { width: 22px; height: 22px; }
+
+/* Estrelas de avaliação */
+.estrelas { display: inline-flex; gap: 3px; align-items: center; }
+.estrelas svg { width: 16px; height: 16px; fill: var(--terracota); }
+.hero-mini .star { width: 15px; height: 15px; fill: var(--terracota); vertical-align: -1px; }
+
+/* Check da lista de valores (bloco sobre) */
+.valor-item .check .ico-svg { width: 16px; height: 16px; stroke-width: 2.4; color: var(--terracota-escuro); }
+
+/* Ícone de sucesso do formulário */
+.form-sucesso .icone-sucesso { color: var(--salvia); }
+.form-sucesso .icone-sucesso .ico-svg { width: 40px; height: 40px; stroke-width: 2; }
+
+/* Redes sociais — footer e equipe */
+.footer-social a { color: rgba(255, 252, 250, 0.9); }
+.footer-social a svg { width: 18px; height: 18px; }
+.profissional-redes a svg { width: 16px; height: 16px; }
+.contato-redes-botoes .btn svg { width: 18px; height: 18px; }
+
+/* Ícones inline do rodapé (contato) */
+.footer-contato .ico {
+  display: inline-flex;
+  align-items: center;
+  color: var(--rosa-po);
+}
+.footer-contato .ico svg { width: 16px; height: 16px; }
+
+/* Foto do hero: enquadramento sóbrio em vez de forma orgânica */
+.hero-foto {
+  border-radius: var(--raio-lg);
+  border-width: 6px;
+}
