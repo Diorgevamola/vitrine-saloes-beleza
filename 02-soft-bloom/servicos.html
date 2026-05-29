@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Serviços — Florescer Studio</title>
+  <meta name="description" content="Conheça os serviços do Florescer Studio: cabelo, manicure e pedicure, estética facial e design de sobrancelhas, com preços e descrições.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container">
+      <a class="logo" href="index.html" aria-label="Florescer Studio — página inicial">
+        <svg class="flor-icone" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <g fill="#D98E73">
+            <ellipse cx="20" cy="9" rx="5.5" ry="8"/>
+            <ellipse cx="20" cy="31" rx="5.5" ry="8"/>
+            <ellipse cx="9" cy="20" rx="8" ry="5.5"/>
+            <ellipse cx="31" cy="20" rx="8" ry="5.5"/>
+          </g>
+          <circle cx="20" cy="20" r="5" fill="#E8B4B8"/>
+        </svg>
+        Florescer <span>Studio</span>
+      </a>
+
+      <nav aria-label="Navegação principal">
+        <ul class="nav-lista" id="menu">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="servicos.html" class="ativo" aria-current="page">Serviços</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="contato.html">Contato</a></li>
+          <li class="nav-cta"><a class="btn btn-primario" href="contato.html">Agendar</a></li>
+        </ul>
+      </nav>
+
+      <button class="hamburguer" aria-label="Abrir menu" aria-controls="menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <!-- PAGE HERO -->
+    <section class="page-hero">
+      <div class="blob flutua" style="width:240px;height:240px;background:radial-gradient(circle,#F4D8DA,transparent 70%);top:-50px;left:-30px;"></div>
+      <div class="blob flutua-lento" style="width:200px;height:200px;background:radial-gradient(circle,#CBD6C2,transparent 70%);bottom:-40px;right:-30px;"></div>
+      <div class="container">
+        <p class="breadcrumb"><a href="index.html">Início</a> · Serviços</p>
+        <h1>Nossos <span class="italico">serviços</span></h1>
+        <p>Cada cuidado é pensado para realçar a sua beleza natural com delicadeza, técnica e muito carinho. Confira nossos preços.</p>
+      </div>
+    </section>
+
+    <!-- LISTA DE SERVIÇOS -->
+    <section class="secao" style="padding-top:30px;">
+      <div class="container">
+
+        <!-- CABELO -->
+        <div class="categoria-servico reveal">
+          <div class="categoria-titulo">
+            <div class="cat-icone" aria-hidden="true">💇‍♀️</div>
+            <div>
+              <h2>Cabelo</h2>
+              <p>Cortes, cor e tratamentos que valorizam o seu brilho</p>
+            </div>
+          </div>
+          <div class="preco-lista">
+            <div class="preco-item">
+              <div class="info"><h3>Corte feminino + finalização</h3><p>Corte personalizado com lavagem, hidratação expressa e escova.</p></div>
+              <div class="preco">R$ 120 <small>a partir de</small></div>
+            </div>
+            <div class="preco-item">
+              <div class="info"><h3>Coloração completa</h3><p>Cobertura de raiz à ponta com produtos veganos e selante de cor.</p></div>
+              <div class="preco">R$ 190 <small>a partir de</small></div>
+            </div>
+            <div class="preco-item">
+              <div class="info"><h3>Mechas &amp; iluminado</h3><p>Técnicas de luzes, balayage ou morena iluminada sob medida.</p></div>
+              <div class="preco">R$ 320 <small>a partir de</small></div>
+            </div>
+            <div class="preco-item">
+              <div class="info"><h3>Hidratação &amp; reconstrução</h3><p>Tratamento profundo para devolver maciez, força e movimento.</p></div>
+              <div class="preco">R$ 95</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- MANICURE & PEDICURE -->
+        <div class="categoria-servico reveal">
+          <div class="categoria-titulo">
+            <div class="cat-icone" style="background:#CBD6C2;" aria-hidden="true">💅</div>
+            <div>
+              <h2>Manicure &amp; Pedicure</h2>
+              <p>Unhas impecáveis num clima de relaxamento</p>
+            </div>
+          </div>
+          <div class="preco-lista">
+            <div class="preco-item">
+              <div class="info"><h3>Manicure tradicional</h3><p>Cutilagem cuidadosa, esmaltação e finalização caprichada.</p></div>
+              <div class="preco">R$ 45</div>
+            </div>
+            <div class="preco-item">
+              <div class="info"><h3>Esmaltação em gel</h3><p>Brilho e durabilidade de até 3 semanas, sem lascar.</p></div>
+              <div class="preco">R$ 80</div>
+            </div>
+            <div class="preco-item">
+              <div class="info"><h3>Pedicure spa</h3><p>Escalda-pés relaxante, esfoliação, hidratação e esmaltação.</p></div>
+              <div class="preco">R$ 70</div>
+            </div>
+            <div class="preco-item">
+              <div class="info"><h3>Combo mãos + pés</h3><p>Manicure e pedicure completos no seu momento de cuidado.</p></div>
+              <div class="preco">R$ 105</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ESTÉTICA FACIAL -->
+        <div class="categoria-servico reveal">
+          <div class="categoria-titulo">
+            <div class="cat-icone" style="background:#F6E3D7;" aria-hidden="true">✨</div>
+            <div>
+              <h2>Estética Facial</h2>
+              <p>Protocolos que iluminam e renovam a sua pele</p>
+            </div>
+          </div>
+          <div class="preco-lista">
+            <div class="preco-item">
+              <div class="info"><h3>Limpeza de pele profunda</h3><p>Higienização, extração suave, máscara calmante e proteção.</p></div>
+              <div class="preco">R$ 150</div>
+            </div>
+            <div class="preco-item">
+              <div class="info"><h3>Hidratação facial</h3><p>Reposição de viço e luminosidade com ativos nutritivos.</p></div>
+              <div class="preco">R$ 110</div>
+            </div>
+            <div class="preco-item">
+              <div class="info"><h3>Revitalização com LED</h3><p>Estímulo de colágeno e brilho com terapia de luz suave.</p></div>
+              <div class="preco">R$ 130</div>
+            </div>
+            <div class="preco-item">
+              <div class="info"><h3>Massagem facial relaxante</h3><p>Drenagem delicada que reduz inchaço e tensão do rosto.</p></div>
+              <div class="preco">R$ 90</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SOBRANCELHAS -->
+        <div class="categoria-servico reveal">
+          <div class="categoria-titulo">
+            <div class="cat-icone" style="background:#EFE0E8;" aria-hidden="true">🌷</div>
+            <div>
+              <h2>Sobrancelhas</h2>
+              <p>Design harmonioso para valorizar o seu olhar</p>
+            </div>
+          </div>
+          <div class="preco-lista">
+            <div class="preco-item">
+              <div class="info"><h3>Design personalizado</h3><p>Mapeamento do formato ideal para o seu rosto, com precisão.</p></div>
+              <div class="preco">R$ 55</div>
+            </div>
+            <div class="preco-item">
+              <div class="info"><h3>Design com henna</h3><p>Definição e preenchimento natural com efeito prolongado.</p></div>
+              <div class="preco">R$ 75</div>
+            </div>
+            <div class="preco-item">
+              <div class="info"><h3>Laminação de sobrancelhas</h3><p>Fios alinhados e volumosos com aspecto preenchido por semanas.</p></div>
+              <div class="preco">R$ 130</div>
+            </div>
+            <div class="preco-item">
+              <div class="info"><h3>Buço com cera</h3><p>Remoção delicada e cuidadosa, com produtos calmantes.</p></div>
+              <div class="preco">R$ 30</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-faixa">
+      <div class="container">
+        <div class="cta-caixa reveal">
+          <h2>Encontrou o seu cuidado favorito?</h2>
+          <p>Agende online em poucos cliques e garanta o seu horário com a nossa equipe.</p>
+          <a class="btn btn-primario btn-grande" href="contato.html">Agende agora</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="blob" style="width:300px;height:300px;background:radial-gradient(circle,rgba(232,180,184,0.15),transparent 70%);top:-80px;right:-60px;"></div>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-sobre">
+          <a class="logo" href="index.html">Florescer <span>Studio</span></a>
+          <p>Um refúgio de beleza e bem-estar feminino, onde cada cliente é tratada com carinho e exclusividade.</p>
+          <div class="footer-social">
+            <a href="https://instagram.com" aria-label="Instagram do Florescer Studio">📷</a>
+            <a href="https://wa.me/5511999990000" aria-label="WhatsApp do Florescer Studio">💬</a>
+            <a href="https://facebook.com" aria-label="Facebook do Florescer Studio">👍</a>
+          </div>
+        </div>
+        <div>
+          <h4>Navegação</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Início</a></li>
+            <li><a href="servicos.html">Serviços</a></li>
+            <li><a href="sobre.html">Sobre nós</a></li>
+            <li><a href="contato.html">Contato</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Serviços</h4>
+          <ul class="footer-links">
+            <li><a href="servicos.html">Cabelo</a></li>
+            <li><a href="servicos.html">Manicure &amp; Pedicure</a></li>
+            <li><a href="servicos.html">Estética Facial</a></li>
+            <li><a href="servicos.html">Sobrancelhas</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contato</h4>
+          <ul class="footer-contato">
+            <li><span class="ico" aria-hidden="true">📍</span> Rua das Camélias, 234 — Jardim Primavera, São Paulo/SP</li>
+            <li><span class="ico" aria-hidden="true">📞</span> <a href="tel:+5511999990000">(11) 99999-0000</a></li>
+            <li><span class="ico" aria-hidden="true">🕊️</span> Ter a Sáb · 9h às 19h</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-base">
+        <span>© <span data-ano>2024</span> Florescer Studio. Feito com carinho. 🌸</span>
+        <span>Modelo demonstrativo · Política de Privacidade</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

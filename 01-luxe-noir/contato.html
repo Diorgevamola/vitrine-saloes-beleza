@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contato &amp; Agendamento — Maison Lumière</title>
+  <meta name="description" content="Agende seu horário na Maison Lumière. Endereço, horários de funcionamento, WhatsApp e Instagram do atelier nos Jardins, São Paulo." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,500;0,600;1,300;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <nav class="nav" aria-label="Navegação principal">
+        <a href="index.html" class="brand" aria-label="Maison Lumière — página inicial">
+          Maison Lumière
+          <small>Atelier de Beleza</small>
+        </a>
+        <button class="nav-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="primary-nav">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="primary-nav">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="servicos.html">Serviços</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="contato.html" class="active">Contato</a></li>
+          <li class="nav-cta"><a href="contato.html" class="btn">Agendar horário</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- PAGE HERO -->
+    <section class="page-hero">
+      <div class="page-hero-media" aria-hidden="true">
+        <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1600&q=80" alt="" loading="eager" />
+      </div>
+      <div class="container">
+        <p class="breadcrumb"><a href="index.html" class="link-underline">Início</a> · Contato</p>
+        <h1>Agende seu horário</h1>
+        <p>
+          Preencha o formulário abaixo e nossa concierge confirmará a sua
+          reserva em breve. Também atendemos por WhatsApp.
+        </p>
+      </div>
+    </section>
+
+    <section class="section-pad">
+      <div class="container">
+        <div class="contact-layout">
+
+          <!-- FORM -->
+          <div class="reveal">
+            <form class="form-card" id="booking-form" novalidate>
+              <div class="form-row">
+                <div class="field">
+                  <label for="nome">Nome completo</label>
+                  <input type="text" id="nome" name="nome" placeholder="Seu nome" data-required autocomplete="name" />
+                  <span class="error-msg">Informe o seu nome.</span>
+                </div>
+                <div class="field">
+                  <label for="telefone">Telefone / WhatsApp</label>
+                  <input type="tel" id="telefone" name="telefone" placeholder="(11) 90000-0000" data-required autocomplete="tel" />
+                  <span class="error-msg">Informe um telefone válido.</span>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="field">
+                  <label for="servico">Serviço desejado</label>
+                  <select id="servico" name="servico" data-required>
+                    <option value="">Selecione um serviço</option>
+                    <optgroup label="Cabelo">
+                      <option>Corte Signature</option>
+                      <option>Corte &amp; Escova Premium</option>
+                      <option>Penteado para Eventos</option>
+                    </optgroup>
+                    <optgroup label="Coloração">
+                      <option>Balayage Sob Medida</option>
+                      <option>Loiro Perfeito</option>
+                      <option>Coloração Completa</option>
+                    </optgroup>
+                    <optgroup label="Tratamentos">
+                      <option>Reconstrução Profunda</option>
+                      <option>Ritual de Nutrição Lumière</option>
+                      <option>Spa Capilar Detox</option>
+                    </optgroup>
+                    <optgroup label="Estética">
+                      <option>Design de Sobrancelhas</option>
+                      <option>Limpeza de Pele Premium</option>
+                      <option>Maquiagem Social</option>
+                      <option>Ritual Noiva Lumière</option>
+                    </optgroup>
+                  </select>
+                  <span class="error-msg">Selecione um serviço.</span>
+                </div>
+                <div class="field">
+                  <label for="data">Data preferida</label>
+                  <input type="date" id="data" name="data" data-required />
+                  <span class="error-msg">Escolha uma data.</span>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="mensagem">Mensagem (opcional)</label>
+                <textarea id="mensagem" name="mensagem" rows="4" placeholder="Conte-nos um pouco sobre o que você procura..."></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-solid">Solicitar agendamento</button>
+            </form>
+
+            <div class="form-success" id="form-success" role="status" aria-live="polite">
+              <strong>Pedido recebido!</strong>
+              Obrigado. Nossa concierge entrará em contato em breve para confirmar
+              o seu horário na Maison Lumière.
+            </div>
+          </div>
+
+          <!-- INFO -->
+          <aside class="contact-info reveal" data-delay="1">
+            <div class="info-block">
+              <h3>Endereço</h3>
+              <p>
+                <strong>Maison Lumière</strong><br />
+                Rua das Magnólias, 412 — Casa<br />
+                Jardins · São Paulo / SP<br />
+                CEP 01410-002
+              </p>
+            </div>
+
+            <div class="info-block">
+              <h3>Horários</h3>
+              <ul class="hours-list">
+                <li><span>Terça a Sexta</span><span>09h — 20h</span></li>
+                <li><span>Sábado</span><span>09h — 18h</span></li>
+                <li><span>Domingo &amp; Segunda</span><span>Fechado</span></li>
+              </ul>
+            </div>
+
+            <div class="info-block">
+              <h3>Fale conosco</h3>
+              <p>
+                <strong>Telefone:</strong> <a href="tel:+551130001234" class="link-underline">+55 11 3000-1234</a><br />
+                <strong>E-mail:</strong> <a href="mailto:ola@maisonlumiere.com.br" class="link-underline">ola@maisonlumiere.com.br</a>
+              </p>
+              <div class="social-row">
+                <a href="https://wa.me/5511930001234" target="_blank" rel="noopener" class="link-underline">WhatsApp</a>
+                <a href="https://instagram.com" target="_blank" rel="noopener" class="link-underline">Instagram</a>
+              </div>
+            </div>
+
+            <div class="map-embed" aria-hidden="true">
+              <img src="https://images.unsplash.com/photo-1524813686514-a57563d77965?auto=format&fit=crop&w=900&q=80" alt="" loading="lazy" />
+            </div>
+          </aside>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="brand">Maison Lumière</span>
+          <p>Atelier de beleza de luxo no coração dos Jardins. Cuidado artesanal, agenda reduzida e atenção integral a cada cliente.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Navegação</h4>
+          <ul>
+            <li><a href="index.html" class="link-underline">Início</a></li>
+            <li><a href="servicos.html" class="link-underline">Serviços</a></li>
+            <li><a href="sobre.html" class="link-underline">Sobre</a></li>
+            <li><a href="contato.html" class="link-underline">Contato</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contato</h4>
+          <ul>
+            <li>Rua das Magnólias, 412<br />Jardins · São Paulo</li>
+            <li><a href="tel:+551130001234" class="link-underline">+55 11 3000-1234</a></li>
+            <li><a href="mailto:ola@maisonlumiere.com.br" class="link-underline">ola@maisonlumiere.com.br</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Siga a Maison</h4>
+          <ul>
+            <li><a href="https://instagram.com" target="_blank" rel="noopener" class="link-underline">Instagram</a></li>
+            <li><a href="https://wa.me/5511930001234" target="_blank" rel="noopener" class="link-underline">WhatsApp</a></li>
+            <li><a href="contato.html" class="link-underline">Agendar horário</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2024</span> Maison Lumière. Todos os direitos reservados.</span>
+        <span class="credits">Atelier de Beleza · Jardins, São Paulo</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

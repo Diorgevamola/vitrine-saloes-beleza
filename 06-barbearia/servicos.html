@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Serviços e Preços — Barbearia Império</title>
+  <meta name="description" content="Confira os serviços da Barbearia Império: corte, barba terapia, combo corte+barba, pezinho e tratamentos. Veja descrição, duração e preços em R$." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@400;500;600;700&family=Barlow:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- HEADER -->
+  <header class="cabecalho">
+    <div class="container nav">
+      <a class="logo" href="index.html" aria-label="Barbearia Império — página inicial">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><line x1="20" y1="4" x2="8.12" y2="15.88"/><line x1="14.47" y1="14.48" x2="20" y2="20"/><line x1="8.12" y1="8.12" x2="12" y2="12"/></svg>
+        <span class="logo__txt">Império<small>Barbearia</small></span>
+      </a>
+      <nav class="nav__menu" aria-label="Navegação principal">
+        <ul class="nav__lista" id="nav-lista">
+          <li><a class="nav__link" href="index.html">Início</a></li>
+          <li><a class="nav__link" href="servicos.html" aria-current="page">Serviços</a></li>
+          <li><a class="nav__link" href="sobre.html">Sobre</a></li>
+          <li><a class="nav__link" href="contato.html">Contato</a></li>
+          <li class="nav__cta"><a class="btn btn--primario" href="contato.html">Agendar horário</a></li>
+        </ul>
+      </nav>
+      <div class="nav__acoes">
+        <button class="hamburguer" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-lista"><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <!-- PÁGINA HERO -->
+    <section class="pagina-hero">
+      <div class="container pagina-hero__conteudo">
+        <nav class="breadcrumb" aria-label="Você está em">
+          <a href="index.html">Início</a> <span>/</span> Serviços
+        </nav>
+        <h1>Serviços & Preços</h1>
+        <p>Cada serviço é executado com técnica apurada e produtos profissionais. Valores transparentes, sem surpresa na hora de pagar.</p>
+      </div>
+    </section>
+
+    <!-- LISTA DE PREÇOS -->
+    <section class="secao" aria-labelledby="precos-titulo">
+      <div class="container">
+        <div class="secao__cabecalho reveal">
+          <p class="eyebrow">Tabela completa</p>
+          <h2 class="titulo-secao" id="precos-titulo">Nosso cardápio</h2>
+        </div>
+
+        <div class="lista-precos">
+          <article class="preco-item reveal" data-delay="1">
+            <span class="preco-item__icone" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><line x1="20" y1="4" x2="8.12" y2="15.88"/><line x1="14.47" y1="14.48" x2="20" y2="20"/><line x1="8.12" y1="8.12" x2="12" y2="12"/></svg>
+            </span>
+            <div class="preco-item__info">
+              <h3>Corte Clássico</h3>
+              <p>Tesoura e máquina com acabamento na navalha. Inclui lavagem e finalização com pomada.</p>
+              <span class="preco-item__duracao"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> 40 minutos</span>
+            </div>
+            <div class="preco-item__valor">R$ 45<small>a partir de</small></div>
+          </article>
+
+          <article class="preco-item reveal" data-delay="1">
+            <span class="preco-item__icone" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 4 8 16"/><path d="M4 20s2-6 8-9c0 0-1 6-8 9Z"/><path d="m14 10 6-6"/></svg>
+            </span>
+            <div class="preco-item__info">
+              <h3>Barba Terapia</h3>
+              <p>Toalha quente, esfoliação, óleos essenciais, modelagem na navalha e hidratação final.</p>
+              <span class="preco-item__duracao"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> 35 minutos</span>
+            </div>
+            <div class="preco-item__valor">R$ 40<small>a partir de</small></div>
+          </article>
+
+          <article class="preco-item reveal" data-delay="1">
+            <span class="preco-item__icone" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20"/><path d="m4.5 6 7.5 6 7.5-6"/><path d="M5 18h14"/></svg>
+            </span>
+            <div class="preco-item__info">
+              <h3>Combo Corte + Barba (Imperador)</h3>
+              <p>O pacote completo: corte clássico + barba terapia, produtos premium e cafezinho por conta da casa.</p>
+              <span class="preco-item__duracao"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> 70 minutos</span>
+            </div>
+            <div class="preco-item__valor">R$ 75<small>economize R$ 10</small></div>
+          </article>
+
+          <article class="preco-item reveal" data-delay="1">
+            <span class="preco-item__icone" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18"/><path d="M3 6h18"/><path d="M3 18h12"/></svg>
+            </span>
+            <div class="preco-item__info">
+              <h3>Pezinho & Contornos</h3>
+              <p>Acabamento na nuca, costeletas e contornos para manter o corte impecável entre as visitas.</p>
+              <span class="preco-item__duracao"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> 15 minutos</span>
+            </div>
+            <div class="preco-item__valor">R$ 20<small>preço fixo</small></div>
+          </article>
+
+          <article class="preco-item reveal" data-delay="1">
+            <span class="preco-item__icone" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3c0 1 .5 1.5.5 3 0 2-2 2.5-2 5a4.5 4.5 0 0 0 9 0c0-2.5-2-3-2-5 0-1.5.5-2 .5-3a3 3 0 0 0-3-3Z"/></svg>
+            </span>
+            <div class="preco-item__info">
+              <h3>Tratamentos Capilares</h3>
+              <p>Hidratação profunda, controle de oleosidade, anti-queda e relaxamento. Avaliação gratuita do couro cabeludo.</p>
+              <span class="preco-item__duracao"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> 45 minutos</span>
+            </div>
+            <div class="preco-item__valor">R$ 60<small>a partir de</small></div>
+          </article>
+
+          <article class="preco-item reveal" data-delay="1">
+            <span class="preco-item__icone" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 2h6v4l-3 3-3-3z"/><path d="M12 9v13"/><path d="M8 22h8"/></svg>
+            </span>
+            <div class="preco-item__info">
+              <h3>Corte Kids</h3>
+              <p>Atendimento especial para os pequenos, com paciência e carinho. O primeiro corte vira lembrança.</p>
+              <span class="preco-item__duracao"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> 30 minutos</span>
+            </div>
+            <div class="preco-item__valor">R$ 35<small>até 10 anos</small></div>
+          </article>
+        </div>
+
+        <div class="aviso-box reveal" data-delay="1">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+          <div>
+            <strong>Bom saber</strong>
+            <p>Valores podem variar conforme comprimento do cabelo, densidade da barba e produtos escolhidos. Aceitamos PIX, dinheiro e cartões. Pacotes mensais com desconto disponíveis — pergunte ao seu barbeiro.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="secao cta-faixa">
+      <div class="container cta-faixa__conteudo reveal">
+        <h2>Pronto para a cadeira?</h2>
+        <p>Escolha seu serviço e agende em poucos cliques. Reserve com o barbeiro da sua confiança.</p>
+        <a class="btn btn--primario" href="contato.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          Agendar horário
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="rodape">
+    <div class="container">
+      <div class="rodape__grid">
+        <div class="rodape__col">
+          <a class="logo" href="index.html" aria-label="Barbearia Império">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><line x1="20" y1="4" x2="8.12" y2="15.88"/><line x1="14.47" y1="14.48" x2="20" y2="20"/><line x1="8.12" y1="8.12" x2="12" y2="12"/></svg>
+            <span class="logo__txt">Império<small>Barbearia</small></span>
+          </a>
+          <p>Tradição, navalha e estilo masculino desde 2009. Onde cada homem é tratado como rei.</p>
+          <div class="rodape__redes">
+            <a href="https://instagram.com" aria-label="Instagram da Barbearia Império" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><line x1="17.5" y1="6.5" x2="17.5" y2="6.5"/></svg></a>
+            <a href="https://wa.me/5511999990000" aria-label="WhatsApp da Barbearia Império" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.24-8.24 8.24Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.48-1.38-1.73-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.56-1.35-.77-1.85-.2-.48-.4-.42-.56-.43h-.48c-.16 0-.43.06-.65.31-.22.25-.86.84-.86 2.05s.88 2.38 1 2.54c.12.16 1.73 2.64 4.2 3.7.59.25 1.04.4 1.4.52.59.18 1.12.16 1.54.1.47-.07 1.47-.6 1.68-1.18.2-.58.2-1.07.14-1.18-.06-.1-.22-.16-.47-.28Z"/></svg></a>
+          </div>
+        </div>
+        <div class="rodape__col">
+          <h4>Navegação</h4>
+          <nav class="rodape__links" aria-label="Links do rodapé">
+            <a href="index.html">Início</a><a href="servicos.html">Serviços</a><a href="sobre.html">Sobre nós</a><a href="contato.html">Contato</a>
+          </nav>
+        </div>
+        <div class="rodape__col">
+          <h4>Serviços</h4>
+          <nav class="rodape__links" aria-label="Serviços">
+            <a href="servicos.html">Corte de cabelo</a><a href="servicos.html">Barba terapia</a><a href="servicos.html">Combo Imperador</a><a href="servicos.html">Tratamentos</a>
+          </nav>
+        </div>
+        <div class="rodape__col">
+          <h4>Contato</h4>
+          <ul class="rodape__contato">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg> Rua dos Barbeiros, 187 — Centro, São Paulo/SP</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg> <a href="tel:+551133334444">(11) 3333-4444</a></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> Ter a Sáb · 09h às 20h</li>
+          </ul>
+        </div>
+      </div>
+      <div class="rodape__base">
+        <p>&copy; <span data-ano>2025</span> Barbearia Império. Todos os direitos reservados.</p>
+        <p>Feito com orgulho — modelo de demonstração.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

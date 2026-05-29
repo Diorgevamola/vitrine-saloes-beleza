@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contato &amp; Agendamento — GLOSS Studio</title>
+  <meta name="description" content="Agende seu horário no GLOSS Studio. Endereço, horários, WhatsApp e Instagram. Formulário rápido de agendamento." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Pular para o conteúdo</a>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Navegação principal">
+      <a href="index.html" class="logo" aria-label="GLOSS Studio — página inicial">
+        GLOSS<span class="dot" aria-hidden="true"></span>
+      </a>
+      <button class="nav-toggle" aria-label="Abrir menu" aria-controls="menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="menu">
+        <li><a href="index.html">Início</a></li>
+        <li><a href="servicos.html">Serviços</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="contato.html" class="active" aria-current="page">Contato</a></li>
+        <li><a href="contato.html" class="btn btn-primary nav-cta">Bora agendar</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-hero" aria-labelledby="ph-title">
+      <span class="blob blob-pink" style="width:240px;height:240px;top:-60px;left:-40px;"></span>
+      <span class="blob blob-lime" style="width:200px;height:200px;bottom:-60px;right:-30px;"></span>
+      <div class="container">
+        <p class="breadcrumb"><a href="index.html">Início</a> / Contato</p>
+        <h1 id="ph-title">Bora <span class="gradient-text">agendar</span></h1>
+        <p>Preenche aí embaixo que a gente confirma seu horário rapidinho. Seu glow está a um clique.</p>
+      </div>
+    </section>
+
+    <section class="section-pad">
+      <div class="container">
+        <div class="contact-grid">
+          <!-- FORM -->
+          <div class="reveal">
+            <form class="form-card" id="booking-form" novalidate>
+              <h2 style="margin-bottom:1.4rem;">Formulário de agendamento</h2>
+
+              <div class="field">
+                <label for="nome">Nome completo</label>
+                <input type="text" id="nome" name="nome" placeholder="Como podemos te chamar?" autocomplete="name" />
+                <span class="error-msg">Por favor, informe seu nome.</span>
+              </div>
+
+              <div class="field-row">
+                <div class="field">
+                  <label for="telefone">Telefone / WhatsApp</label>
+                  <input type="tel" id="telefone" name="telefone" placeholder="(11) 99999-0000" autocomplete="tel" />
+                  <span class="error-msg">Informe um telefone válido.</span>
+                </div>
+                <div class="field">
+                  <label for="data">Data desejada</label>
+                  <input type="date" id="data" name="data" />
+                  <span class="error-msg">Escolha uma data.</span>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="servico">Serviço</label>
+                <select id="servico" name="servico">
+                  <option value="">Selecione um serviço…</option>
+                  <option value="cabelo">Cabelo &amp; Cor</option>
+                  <option value="nailart">Nail Art</option>
+                  <option value="cilios">Cílios &amp; Sobrancelhas</option>
+                  <option value="maquiagem">Maquiagem</option>
+                  <option value="combo">Combo (vários serviços)</option>
+                </select>
+                <span class="error-msg">Selecione um serviço.</span>
+              </div>
+
+              <div class="field">
+                <label for="mensagem">Mensagem (opcional)</label>
+                <textarea id="mensagem" name="mensagem" placeholder="Conta pra gente a ideia do seu glow…"></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">
+                Enviar agendamento →
+              </button>
+            </form>
+
+            <div class="form-success" id="form-success" role="alert">
+              <h3>Recebido! ✨</h3>
+              <p>Seu pedido de agendamento chegou pra gente. Em breve confirmamos seu horário pelo WhatsApp. Já pode ir escolhendo a cor!</p>
+            </div>
+          </div>
+
+          <!-- INFO -->
+          <aside class="info-card reveal d1" aria-label="Informações de contato">
+            <h3>Onde a gente brilha</h3>
+
+            <div class="info-item">
+              <span class="ico" aria-hidden="true">📍</span>
+              <div>
+                <strong>Endereço</strong>
+                <span>Rua das Acácias, 234 — Vila Madalena, São Paulo/SP</span>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <span class="ico" aria-hidden="true">💬</span>
+              <div>
+                <strong>WhatsApp</strong>
+                <a href="https://wa.me/5511999990000">(11) 99999-0000</a>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <span class="ico" aria-hidden="true">📸</span>
+              <div>
+                <strong>Instagram</strong>
+                <a href="https://instagram.com">@glossstudio</a>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <span class="ico" aria-hidden="true">⏰</span>
+              <div>
+                <strong>Horários</strong>
+                <ul class="hours-list" style="margin-top:0.5rem;">
+                  <li><span>Seg</span><span>Fechado</span></li>
+                  <li><span>Ter – Sex</span><span>09h – 20h</span></li>
+                  <li><span>Sábado</span><span>09h – 18h</span></li>
+                  <li><span>Domingo</span><span>10h – 16h</span></li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="social-row">
+              <a href="https://instagram.com" aria-label="Instagram do GLOSS Studio">IG</a>
+              <a href="https://wa.me/5511999990000" aria-label="WhatsApp do GLOSS Studio">WA</a>
+              <a href="https://tiktok.com" aria-label="TikTok do GLOSS Studio">TT</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span class="blob blob-purple" style="width:260px;height:260px;bottom:-120px;right:-80px;opacity:0.35;"></span>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <span class="logo">GLOSS<span class="dot" aria-hidden="true"></span></span>
+          <p>Beleza jovem, colorida e sem clichê. O studio onde seu glow é o protagonista.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Navegar</h4>
+          <a href="index.html">Início</a>
+          <a href="servicos.html">Serviços</a>
+          <a href="sobre.html">Sobre</a>
+          <a href="contato.html">Contato</a>
+        </div>
+        <div class="footer-col">
+          <h4>Serviços</h4>
+          <a href="servicos.html">Cabelo &amp; Cor</a>
+          <a href="servicos.html">Nail Art</a>
+          <a href="servicos.html">Cílios</a>
+          <a href="servicos.html">Maquiagem</a>
+        </div>
+        <div class="footer-col">
+          <h4>Fala com a gente</h4>
+          <p>Rua das Acácias, 234 — Vila Madalena, São Paulo/SP</p>
+          <a href="https://wa.me/5511999990000">WhatsApp (11) 99999-0000</a>
+          <a href="https://instagram.com">@glossstudio</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year">2026</span> GLOSS Studio. Feito com muito glow.</span>
+        <span>Site modelo — conteúdo fictício.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terra Bela — Salão de Beleza Boho & Aconchegante</title>
+  <meta name="description" content="Terra Bela é um salão de beleza boho e acolhedor. Cabelo, coloração natural, estética e bem-estar em um refúgio quente e artesanal. Agende sua experiência." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Mulish:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main" style="position:absolute;left:-999px;top:0;background:var(--terracota);color:#fff;padding:.7rem 1rem;border-radius:0 0 8px 0;z-index:200;" onfocus="this.style.left='0'" onblur="this.style.left='-999px'">Pular para o conteúdo</a>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container">
+      <nav class="nav" aria-label="Navegação principal">
+        <a class="brand" href="index.html" aria-label="Terra Bela — página inicial">
+          <svg class="brand__mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+            <circle cx="24" cy="24" r="11" fill="#C0653F" />
+            <g stroke="#D9A441" stroke-width="2.4" stroke-linecap="round">
+              <line x1="24" y1="3" x2="24" y2="9" />
+              <line x1="24" y1="39" x2="24" y2="45" />
+              <line x1="3" y1="24" x2="9" y2="24" />
+              <line x1="39" y1="24" x2="45" y2="24" />
+              <line x1="9" y1="9" x2="13" y2="13" />
+              <line x1="35" y1="35" x2="39" y2="39" />
+              <line x1="39" y1="9" x2="35" y2="13" />
+              <line x1="13" y1="35" x2="9" y2="39" />
+            </g>
+          </svg>
+          <strong>Terra <span>Bela</span></strong>
+        </a>
+
+        <button class="nav__toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-principal">
+          <span></span><span></span><span></span>
+        </button>
+
+        <ul class="nav__links" id="menu-principal">
+          <li><a href="index.html" class="is-active" aria-current="page">Início</a></li>
+          <li><a href="servicos.html">Serviços</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="contato.html">Contato</a></li>
+          <li><a href="contato.html" class="btn btn--primary">Agendar</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero">
+      <svg class="hero__sun" viewBox="0 0 200 200" aria-hidden="true">
+        <circle cx="100" cy="100" r="44" fill="#D9A441" />
+        <g stroke="#C0653F" stroke-width="3" stroke-linecap="round">
+          <line x1="100" y1="20" x2="100" y2="44" />
+          <line x1="100" y1="156" x2="100" y2="180" />
+          <line x1="20" y1="100" x2="44" y2="100" />
+          <line x1="156" y1="100" x2="180" y2="100" />
+          <line x1="43" y1="43" x2="60" y2="60" />
+          <line x1="140" y1="140" x2="157" y2="157" />
+          <line x1="157" y1="43" x2="140" y2="60" />
+          <line x1="60" y1="140" x2="43" y2="157" />
+        </g>
+      </svg>
+      <div class="container">
+        <div class="hero__grid">
+          <div class="hero__content">
+            <span class="eyebrow reveal-up">Salão de beleza · Refúgio boho</span>
+            <h1 class="hero__title reveal-up">Beleza que nasce <em>do calor</em> da terra</h1>
+            <p class="hero__text reveal-up">No Terra Bela, cada atendimento é um ritual acolhedor. Cabelo, cor natural, estética e bem-estar em um espaço artesanal feito para você desacelerar e florescer.</p>
+            <div class="hero__cta reveal-up">
+              <a href="contato.html" class="btn btn--primary">
+                Agendar minha visita
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+              <a href="servicos.html" class="btn btn--ghost">Ver serviços</a>
+            </div>
+            <div class="hero__stats reveal-up">
+              <div class="hero__stat"><strong>12+</strong><span>anos cuidando de você</span></div>
+              <div class="hero__stat"><strong>8</strong><span>especialistas no time</span></div>
+              <div class="hero__stat"><strong>4,9★</strong><span>avaliação das clientes</span></div>
+            </div>
+          </div>
+
+          <div class="hero__media">
+            <div class="hero__arch">
+              <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=900&q=80"
+                   alt="Cliente sorrindo após atendimento em ambiente acolhedor de salão"
+                   loading="eager" width="900" height="1200" />
+            </div>
+            <div class="hero__badge">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l2.4 6.6L21 9l-5 4.4L17.5 21 12 17.3 6.5 21 8 13.4 3 9l6.6-.4z"/></svg>
+              <div>
+                <strong>Atendimento humano</strong>
+                <span>café, conversa e carinho</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVIÇOS DESTAQUE -->
+    <section class="section section--creme" id="servicos">
+      <div class="container">
+        <div class="section-head sr">
+          <span class="eyebrow">O que fazemos</span>
+          <h2 class="section-title">Cuidados pensados com afeto</h2>
+          <p class="section-intro">Do corte autoral à coloração com pigmentos naturais — tudo com produtos conscientes e mãos experientes.</p>
+        </div>
+
+        <div class="cards">
+          <article class="card sr">
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4L8.12 15.88M14.47 14.48L20 20M8.12 8.12L12 12"/></svg>
+            </div>
+            <h3>Cabelo</h3>
+            <p>Cortes autorais, finalização e tratamentos que respeitam a textura natural dos seus fios.</p>
+            <a href="servicos.html" class="card__link">Ver opções <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </article>
+
+          <article class="card sr sr--delay-1">
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 11a7 7 0 1 1-14 0c0-5 7-9 7-9s7 4 7 9z"/><path d="M9 11a3 3 0 0 0 6 0"/></svg>
+            </div>
+            <h3>Coloração Natural</h3>
+            <p>Henna, ervas e pigmentos botânicos para cores quentes, vivas e sem agressão.</p>
+            <a href="servicos.html" class="card__link">Ver opções <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </article>
+
+          <article class="card sr sr--delay-2">
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01"/></svg>
+            </div>
+            <h3>Estética</h3>
+            <p>Limpeza de pele, design de sobrancelhas e protocolos faciais com cosméticos naturais.</p>
+            <a href="servicos.html" class="card__link">Ver opções <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </article>
+
+          <article class="card sr sr--delay-3">
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12c4 0 4-4 8-4s4 4 8 4M3 17c4 0 4-4 8-4s4 4 8 4"/><circle cx="6" cy="6" r="1.5"/></svg>
+            </div>
+            <h3>Massagem & Bem-estar</h3>
+            <p>Relaxamento, aromaterapia e rituais de toque para reconectar corpo e mente.</p>
+            <a href="servicos.html" class="card__link">Ver opções <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section class="section" id="sobre">
+      <div class="container">
+        <div class="about__grid">
+          <div class="about__media sr">
+            <img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=800&q=80"
+                 alt="Ambiente interno aconchegante do salão com plantas e tons terrosos"
+                 loading="lazy" width="800" height="1000" />
+          </div>
+          <div class="sr sr--delay-1">
+            <span class="eyebrow">Nosso jeito</span>
+            <h2 class="section-title">Um refúgio caloroso para a sua beleza</h2>
+            <p class="section-intro">Nascemos da vontade de criar um lugar onde beleza e bem-estar caminham juntos. Aqui o tempo é mais lento, o cheiro é de ervas e a recepção é sempre com sorriso.</p>
+            <ul class="about__list">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+                <span><strong>Produtos conscientes</strong> — cruelty-free e de baixo impacto ambiental.</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+                <span><strong>Atendimento sem pressa</strong> — agenda equilibrada para cuidar de você de verdade.</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+                <span><strong>Espaço artesanal</strong> — móveis de madeira, fibras naturais e luz dourada.</span>
+              </li>
+            </ul>
+            <p style="margin-top:1.6rem;">
+              <a href="sobre.html" class="btn btn--ghost">Conheça nossa história</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERIA -->
+    <section class="section section--barro">
+      <div class="container">
+        <div class="section-head sr">
+          <span class="eyebrow">Nosso espaço</span>
+          <h2 class="section-title">Cantos que abraçam</h2>
+          <p class="section-intro">Um passeio pelos detalhes que tornam o Terra Bela um lugar único.</p>
+        </div>
+        <div class="gallery">
+          <figure class="gallery__item gallery__item--tall sr">
+            <img src="https://images.unsplash.com/photo-1633681926022-84c23e8cb2d6?auto=format&fit=crop&w=600&q=80" alt="Detalhe de cadeira e espelho do salão" loading="lazy" width="600" height="900" />
+          </figure>
+          <figure class="gallery__item sr sr--delay-1">
+            <img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=600&q=80" alt="Profissional finalizando penteado" loading="lazy" width="600" height="600" />
+          </figure>
+          <figure class="gallery__item sr sr--delay-2">
+            <img src="https://images.unsplash.com/photo-1571875257727-256c39da42af?auto=format&fit=crop&w=600&q=80" alt="Ritual de cuidado facial" loading="lazy" width="600" height="600" />
+          </figure>
+          <figure class="gallery__item sr sr--delay-1">
+            <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=600&q=80" alt="Cabelo com tons quentes e ondas naturais" loading="lazy" width="600" height="600" />
+          </figure>
+          <figure class="gallery__item sr sr--delay-2">
+            <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=600&q=80" alt="Produtos naturais em prateleira de madeira" loading="lazy" width="600" height="600" />
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- DEPOIMENTOS -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head sr">
+          <span class="eyebrow">Quem vive, recomenda</span>
+          <h2 class="section-title">Histórias que aquecem</h2>
+        </div>
+        <div class="testimonials">
+          <blockquote class="testimonial sr">
+            <div class="testimonial__stars" aria-label="5 de 5 estrelas">★★★★★</div>
+            <p class="testimonial__quote">"Saí leve, bonita e com a sensação de ter sido cuidada de verdade. O Terra Bela virou meu lugar favorito da semana."</p>
+            <div class="testimonial__author">
+              <img class="testimonial__avatar" src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=120&q=80" alt="" loading="lazy" width="48" height="48" />
+              <div><strong>Marina Alencar</strong><span>cliente há 3 anos</span></div>
+            </div>
+          </blockquote>
+
+          <blockquote class="testimonial sr sr--delay-1">
+            <div class="testimonial__stars" aria-label="5 de 5 estrelas">★★★★★</div>
+            <p class="testimonial__quote">"A coloração com henna deixou meu cabelo com um tom quente lindo e super saudável. Profissionais incríveis e atenciosas."</p>
+            <div class="testimonial__author">
+              <img class="testimonial__avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=80" alt="" loading="lazy" width="48" height="48" />
+              <div><strong>Helena Rocha</strong><span>cliente há 1 ano</span></div>
+            </div>
+          </blockquote>
+
+          <blockquote class="testimonial sr sr--delay-2">
+            <div class="testimonial__stars" aria-label="5 de 5 estrelas">★★★★★</div>
+            <p class="testimonial__quote">"Ambiente aconchegante, cheiro maravilhoso e uma massagem que me reconectou comigo mesma. Recomendo de olhos fechados."</p>
+            <div class="testimonial__author">
+              <img class="testimonial__avatar" src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=120&q=80" alt="" loading="lazy" width="48" height="48" />
+              <div><strong>Beatriz Nunes</strong><span>cliente há 2 anos</span></div>
+            </div>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section section--creme">
+      <div class="container">
+        <div class="cta-band sr">
+          <svg class="cta-band__sun" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="50" fill="#fff"/><g stroke="#fff" stroke-width="4" stroke-linecap="round"><line x1="100" y1="20" x2="100" y2="46"/><line x1="100" y1="154" x2="100" y2="180"/><line x1="20" y1="100" x2="46" y2="100"/><line x1="154" y1="100" x2="180" y2="100"/></g></svg>
+          <h2>Pronta para o seu momento Terra Bela?</h2>
+          <p>Reserve um horário e deixe a gente cuidar de você com todo o carinho que você merece.</p>
+          <a href="contato.html" class="btn btn--light">Agendar agora</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <svg class="site-footer__sun" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="50" fill="#D9A441"/><g stroke="#D9A441" stroke-width="4" stroke-linecap="round"><line x1="100" y1="20" x2="100" y2="46"/><line x1="100" y1="154" x2="100" y2="180"/><line x1="20" y1="100" x2="46" y2="100"/><line x1="154" y1="100" x2="180" y2="100"/></g></svg>
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <span class="brand"><strong>Terra <span>Bela</span></strong></span>
+          <p>Um salão de beleza boho e acolhedor, onde cada cuidado é um ritual de afeto.</p>
+        </div>
+        <div class="footer__col">
+          <h4>Navegação</h4>
+          <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="servicos.html">Serviços</a></li>
+            <li><a href="sobre.html">Sobre</a></li>
+            <li><a href="contato.html">Contato</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Serviços</h4>
+          <ul>
+            <li><a href="servicos.html">Cabelo</a></li>
+            <li><a href="servicos.html">Coloração Natural</a></li>
+            <li><a href="servicos.html">Estética</a></li>
+            <li><a href="servicos.html">Bem-estar</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Contato</h4>
+          <ul>
+            <li>Rua das Acácias, 240 — Jardim Sol Poente</li>
+            <li><a href="tel:+551133224455">(11) 3322-4455</a></li>
+            <li><a href="https://wa.me/5511999998888">WhatsApp: (11) 99999-8888</a></li>
+            <li><a href="https://instagram.com">@terrabela.salao</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© <span data-year>2026</span> Terra Bela. Todos os direitos reservados.</span>
+        <span>Feito com calor e carinho.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

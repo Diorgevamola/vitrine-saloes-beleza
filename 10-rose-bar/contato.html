@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contato e Agendamento — Rosé Beauty Bar</title>
+  <meta name="description" content="Agende seu horário no Rosé Beauty Bar. Endereço nos Jardins (SP), horários de funcionamento, WhatsApp e Instagram. Beleza com hora marcada." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Italiana&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Pular para o conteúdo</a>
+
+  <header class="header">
+    <div class="container">
+      <nav class="nav" aria-label="Navegação principal">
+        <a class="brand" href="index.html" aria-label="Rosé Beauty Bar — página inicial">
+          <span class="brand-mark" aria-hidden="true">R</span>
+          <span class="brand-name">Rosé<small>Beauty Bar</small></span>
+        </a>
+        <button class="nav-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-menu">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="nav-menu">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="servicos.html">Serviços</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="contato.html" class="active" aria-current="page">Contato</a></li>
+          <li class="nav-cta"><a class="btn btn-primary" href="#booking-form">Agendar</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Vamos nos conhecer</span>
+        <h1>Agende seu horário</h1>
+        <p>Preencha o formulário e nossa equipe confirma o seu atendimento pelo WhatsApp.</p>
+        <nav class="breadcrumb" aria-label="Você está em">
+          <a href="index.html">Início</a> · Contato
+        </nav>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-grid">
+
+        <!-- Formulário -->
+        <div class="form-card sr">
+          <h2 class="section-title" style="font-size: clamp(1.7rem, 4vw, 2.2rem); margin-bottom: 0.4rem;">Solicitar agendamento</h2>
+          <p style="color: var(--ink-soft); margin-bottom: 1.6rem; font-size: 0.95rem;">Campos com <span style="color: var(--rose-gold-dark);">*</span> são obrigatórios.</p>
+
+          <div class="form-success" id="form-success">
+            <span class="ring" aria-hidden="true">✓</span>
+            <div>
+              <strong>Pedido enviado com sucesso!</strong>
+              <span>Em breve entraremos em contato para confirmar seu horário. 💕</span>
+            </div>
+          </div>
+
+          <form id="booking-form" novalidate>
+            <div class="form-row">
+              <label class="field-label" for="name">Nome completo <span class="req">*</span></label>
+              <input class="input" type="text" id="name" name="name" autocomplete="name" required placeholder="Seu nome" />
+              <span class="field-error">Por favor, informe o seu nome.</span>
+            </div>
+
+            <div class="form-grid-2">
+              <div class="form-row">
+                <label class="field-label" for="phone">Telefone / WhatsApp <span class="req">*</span></label>
+                <input class="input" type="tel" id="phone" name="phone" autocomplete="tel" required placeholder="(11) 99999-9999" />
+                <span class="field-error">Informe um telefone válido com DDD.</span>
+              </div>
+              <div class="form-row">
+                <label class="field-label" for="date">Data desejada <span class="req">*</span></label>
+                <input class="input" type="date" id="date" name="date" required />
+                <span class="field-error">Escolha uma data a partir de hoje.</span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <label class="field-label" for="service">Serviço <span class="req">*</span></label>
+              <select class="select" id="service" name="service" required>
+                <option value="">Selecione um serviço</option>
+                <option value="unhas">Nail Designer (unhas)</option>
+                <option value="cilios">Cílios (volume / fio a fio)</option>
+                <option value="sobrancelhas">Sobrancelhas (design / henna)</option>
+                <option value="maquiagem">Maquiagem</option>
+                <option value="combo">Combo de serviços</option>
+                <option value="outro">Outro / não sei ainda</option>
+              </select>
+              <span class="field-error">Selecione o serviço desejado.</span>
+            </div>
+
+            <div class="form-row">
+              <label class="field-label" for="message">Mensagem</label>
+              <textarea class="textarea" id="message" name="message" placeholder="Conte um pouco do que você procura, horário de preferência, etc."></textarea>
+            </div>
+
+            <button class="btn btn-primary" type="submit" style="width: 100%;">Enviar pedido de agendamento</button>
+          </form>
+        </div>
+
+        <!-- Informações -->
+        <aside class="info-card sr delay-1" aria-label="Informações de contato">
+          <div class="info-block">
+            <h3><span class="ic" aria-hidden="true">📍</span> Endereço</h3>
+            <p>Rua das Acácias, 245 — Jardins<br />São Paulo · SP · 01415-000</p>
+          </div>
+
+          <div class="info-block">
+            <h3><span class="ic" aria-hidden="true">🕐</span> Horários</h3>
+            <ul class="hours-list">
+              <li><span>Terça a sexta</span><span>09h — 20h</span></li>
+              <li><span>Sábado</span><span>09h — 18h</span></li>
+              <li><span>Domingo e segunda</span><span>Fechado</span></li>
+            </ul>
+          </div>
+
+          <div class="info-block">
+            <h3><span class="ic" aria-hidden="true">💬</span> Fale com a gente</h3>
+            <p>Prefere conversar direto? Estamos no WhatsApp e no Instagram.</p>
+            <div class="social-row">
+              <a class="social-btn" href="https://wa.me/5511999999999" aria-label="Falar no WhatsApp">
+                <span aria-hidden="true">📱</span> WhatsApp
+              </a>
+              <a class="social-btn" href="https://instagram.com" aria-label="Seguir no Instagram">
+                <span aria-hidden="true">📷</span> Instagram
+              </a>
+            </div>
+          </div>
+
+          <div class="info-block">
+            <h3><span class="ic" aria-hidden="true">✦</span> Política de horários</h3>
+            <p>Pedimos a gentileza de avisar com 24h de antecedência em caso de cancelamento. Atrasos de mais de 15 min podem precisar de reagendamento.</p>
+          </div>
+        </aside>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <span class="brand-name">Rosé<small>Beauty Bar</small></span>
+          <p class="footer-about">Boutique de beleza premium dedicada a realçar a sua confiança com técnica, carinho e um toque rosé.</p>
+        </div>
+        <div>
+          <h4>Navegar</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Início</a></li>
+            <li><a href="servicos.html">Serviços</a></li>
+            <li><a href="sobre.html">Sobre</a></li>
+            <li><a href="contato.html">Contato</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Serviços</h4>
+          <ul class="footer-links">
+            <li><a href="servicos.html">Nail Designer</a></li>
+            <li><a href="servicos.html">Cílios</a></li>
+            <li><a href="servicos.html">Sobrancelhas</a></li>
+            <li><a href="servicos.html">Maquiagem</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contato</h4>
+          <ul class="footer-contact">
+            <li><span aria-hidden="true">📍</span> Rua das Acácias, 245 — Jardins, São Paulo</li>
+            <li><span aria-hidden="true">📱</span> <a href="https://wa.me/5511999999999">(11) 99999-9999</a></li>
+            <li><span aria-hidden="true">📷</span> <a href="https://instagram.com">@rosebeautybar</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year">2026</span> Rosé Beauty Bar. Todos os direitos reservados.</span>
+        <span>Feito com carinho · São Paulo, SP</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

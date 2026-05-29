@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Belle Époque — Salão de Beleza Art Déco</title>
+  <meta name="description" content="Belle Époque, salão de beleza com sofisticação Art Déco. Cabelo, penteados de noiva, maquiagem e estética no coração da elegância vintage. Agende seu horário." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poiret+One&family=Cormorant:ital,wght@0,400;0,600;1,400;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Pular para o conteúdo</a>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="brand" aria-label="Belle Époque — página inicial">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true" fill="none">
+          <rect x="6" y="6" width="28" height="28" stroke="#CBA55B" stroke-width="1.2" transform="rotate(45 20 20)"/>
+          <rect x="12" y="12" width="16" height="16" stroke="#CBA55B" stroke-width="1.2"/>
+          <path d="M20 10 L20 30 M10 20 L30 20" stroke="#CBA55B" stroke-width="1" opacity="0.6"/>
+          <circle cx="20" cy="20" r="3" fill="#CBA55B"/>
+        </svg>
+        <span>Belle Époque<small>Salão & Atelier</small></span>
+      </a>
+
+      <button class="nav-toggle" aria-label="Abrir menu" aria-controls="primary-nav" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav id="primary-nav" aria-label="Navegação principal">
+        <ul class="nav-menu">
+          <li><a href="index.html" class="active" aria-current="page">Início</a></li>
+          <li><a href="servicos.html">Serviços</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="contato.html">Contato</a></li>
+          <li class="nav-cta"><a href="contato.html">Agendar</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <div class="nav-overlay" aria-hidden="true"></div>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" aria-label="Apresentação">
+      <div class="hero__bg">
+        <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1600&q=80"
+             alt="" aria-hidden="true" loading="eager" />
+      </div>
+      <svg class="hero__sunburst" viewBox="0 0 200 200" aria-hidden="true">
+        <g stroke="#CBA55B" stroke-width="0.4">
+          <line x1="100" y1="100" x2="100" y2="0"/>
+          <line x1="100" y1="100" x2="135" y2="6"/>
+          <line x1="100" y1="100" x2="166" y2="34"/>
+          <line x1="100" y1="100" x2="194" y2="65"/>
+          <line x1="100" y1="100" x2="200" y2="100"/>
+          <line x1="100" y1="100" x2="194" y2="135"/>
+          <line x1="100" y1="100" x2="166" y2="166"/>
+          <line x1="100" y1="100" x2="135" y2="194"/>
+          <line x1="100" y1="100" x2="100" y2="200"/>
+          <line x1="100" y1="100" x2="65" y2="194"/>
+          <line x1="100" y1="100" x2="34" y2="166"/>
+          <line x1="100" y1="100" x2="6" y2="135"/>
+          <line x1="100" y1="100" x2="0" y2="100"/>
+          <line x1="100" y1="100" x2="6" y2="65"/>
+          <line x1="100" y1="100" x2="34" y2="34"/>
+          <line x1="100" y1="100" x2="65" y2="6"/>
+        </g>
+        <circle cx="100" cy="100" r="40" fill="none" stroke="#CBA55B" stroke-width="0.6"/>
+        <circle cx="100" cy="100" r="55" fill="none" stroke="#CBA55B" stroke-width="0.4"/>
+      </svg>
+
+      <div class="hero__inner">
+        <div class="hero__frame">
+          <span class="hero__est reveal-up d1">Desde 1924 · Estilo Atemporal</span>
+          <h1 class="reveal-up d2">Belle <span class="gold">Époque</span></h1>
+          <p class="hero__tagline reveal-up d3">Onde o glamour dos anos dourados encontra a beleza de hoje</p>
+          <div class="deco-rule reveal-up d3"><span class="diamond"></span></div>
+          <div class="hero__cta reveal-up d4">
+            <a href="contato.html" class="btn btn--solid">Agendar Horário</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVIÇOS DESTAQUE -->
+    <section class="section section--emerald" aria-labelledby="svc-title">
+      <div class="container">
+        <span class="eyebrow sr">A Casa Belle Époque</span>
+        <h2 class="section-title sr" id="svc-title">Nossas Especialidades</h2>
+        <div class="deco-rule sr"><span class="diamond"></span></div>
+        <p class="section-sub sr">Cada detalhe pensado para revelar a sua versão mais elegante.</p>
+
+        <div class="cards">
+          <article class="card sr delay-1">
+            <svg class="card__icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+              <path d="M24 6c-6 0-10 5-10 12 0 9 4 14 10 24 6-10 10-15 10-24 0-7-4-12-10-12z"/>
+              <path d="M24 14v20" stroke-linecap="round"/>
+            </svg>
+            <h3>Cabelo</h3>
+            <p>Cortes assinados, colorimetria de alta moda e tratamentos de brilho que honram a sua história.</p>
+          </article>
+
+          <article class="card sr delay-2">
+            <svg class="card__icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+              <circle cx="24" cy="18" r="10"/>
+              <path d="M14 26c-2 6-2 12-2 16M34 26c2 6 2 12 2 16" stroke-linecap="round"/>
+              <path d="M24 4l2 4 4-2-2 4 4 2-4 2 2 4-4-2-2 4-2-4-4 2 2-4-4-2 4-2-2-4 4 2z" opacity="0.5"/>
+            </svg>
+            <h3>Penteados & Noivas</h3>
+            <p>Penteados de festa e produções de noiva com a sofisticação de um atelier dos anos 20.</p>
+          </article>
+
+          <article class="card sr delay-3">
+            <svg class="card__icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+              <rect x="18" y="6" width="12" height="20" rx="3"/>
+              <path d="M18 12h12" />
+              <path d="M24 26v12M19 42h10" stroke-linecap="round"/>
+            </svg>
+            <h3>Maquiagem</h3>
+            <p>Make social, glam e editorial. Pele luminosa, olhar marcante e o lábio perfeito.</p>
+          </article>
+
+          <article class="card sr delay-1">
+            <svg class="card__icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+              <circle cx="24" cy="24" r="16"/>
+              <path d="M24 12v24M12 24h24" opacity="0.5"/>
+              <circle cx="24" cy="24" r="5"/>
+            </svg>
+            <h3>Estética</h3>
+            <p>Limpeza de pele, design de sobrancelhas e cuidados que realçam a sua beleza natural.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section class="section section--deep" aria-labelledby="about-title">
+      <div class="container">
+        <div class="about-split">
+          <div class="about-split__media sr">
+            <img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=800&q=80"
+                 alt="Cliente sendo cuidada no salão Belle Époque" loading="lazy" />
+          </div>
+          <div class="about-split__body sr delay-1">
+            <span class="eyebrow">A Nossa Essência</span>
+            <h2 id="about-title">Um templo do glamour vintage</h2>
+            <div class="deco-rule"><span class="diamond"></span></div>
+            <p>No coração da cidade, a Belle Époque nasceu da paixão pela elegância atemporal. Inspiramo-nos no esplendor dos anos dourados — geometria, ouro e simetria — para criar experiências de beleza que parecem saídas de um salão parisiense de 1924.</p>
+            <p>Aqui, cada cliente é recebida como uma estrela. Champanhe, música suave e mãos artesãs dedicadas a fazer você brilhar.</p>
+            <div class="about-stats">
+              <div class="stat"><strong>100<span>+</span></strong><span>Anos de Tradição</span></div>
+              <div class="stat"><strong>12K</strong><span>Clientes Encantadas</span></div>
+              <div class="stat"><strong>9</strong><span>Profissionais Premiados</span></div>
+            </div>
+            <a href="sobre.html" class="btn">Conheça a História</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERIA -->
+    <section class="section section--emerald" aria-labelledby="gal-title">
+      <div class="container">
+        <span class="eyebrow sr">Portfólio</span>
+        <h2 class="section-title sr" id="gal-title">Galeria de Transformações</h2>
+        <div class="deco-rule sr"><span class="diamond"></span></div>
+        <p class="section-sub sr">Resultados que falam por si — do clássico ao deslumbrante.</p>
+
+        <div class="gallery">
+          <figure class="gallery__item sr">
+            <img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=600&q=80" alt="Penteado elegante com ondas vintage" loading="lazy" />
+            <span>Ondas Gatsby</span>
+          </figure>
+          <figure class="gallery__item sr delay-1">
+            <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=600&q=80" alt="Maquiagem glamourosa de olhos marcantes" loading="lazy" />
+            <span>Glam Olhar</span>
+          </figure>
+          <figure class="gallery__item sr delay-2">
+            <img src="https://images.unsplash.com/photo-1560869713-7d0a29430803?auto=format&fit=crop&w=600&q=80" alt="Coloração de cabelo dourada e luminosa" loading="lazy" />
+            <span>Loiro Dourado</span>
+          </figure>
+          <figure class="gallery__item sr">
+            <img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=600&q=80" alt="Penteado de noiva preso e sofisticado" loading="lazy" />
+            <span>Atelier Noivas</span>
+          </figure>
+          <figure class="gallery__item sr delay-1">
+            <img src="https://images.unsplash.com/photo-1492106087820-71f1a00d2b11?auto=format&fit=crop&w=600&q=80" alt="Corte de cabelo moderno e estiloso" loading="lazy" />
+            <span>Corte Assinado</span>
+          </figure>
+          <figure class="gallery__item sr delay-2">
+            <img src="https://images.unsplash.com/photo-1457972729786-0411a3b2b626?auto=format&fit=crop&w=600&q=80" alt="Detalhe de maquiagem com batom marcante" loading="lazy" />
+            <span>Lábio Rubi</span>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- DEPOIMENTOS -->
+    <section class="section section--noir" aria-labelledby="depo-title">
+      <div class="container">
+        <span class="eyebrow sr">Vozes da Casa</span>
+        <h2 class="section-title sr" id="depo-title">O Que Dizem as Nossas Clientes</h2>
+        <div class="deco-rule sr"><span class="diamond"></span></div>
+        <p class="section-sub sr">A confiança de quem volta sempre.</p>
+
+        <div class="testimonials">
+          <figure class="quote sr">
+            <span class="quote__mark" aria-hidden="true">&ldquo;</span>
+            <p>Saí da Belle Époque sentindo-me uma diva dos anos 20. O penteado durou a festa inteira e os elogios não pararam.</p>
+            <figcaption class="quote__author">
+              <span class="avatar" aria-hidden="true">H</span>
+              <span><strong>Helena Vasconcelos</strong><span>Noiva 2025</span></span>
+            </figcaption>
+          </figure>
+          <figure class="quote sr delay-1">
+            <span class="quote__mark" aria-hidden="true">&ldquo;</span>
+            <p>A colorimetria delas é arte. Meu loiro nunca esteve tão luminoso e a experiência, com champanhe e tudo, é impecável.</p>
+            <figcaption class="quote__author">
+              <span class="avatar" aria-hidden="true">M</span>
+              <span><strong>Mariana Duarte</strong><span>Cliente há 6 anos</span></span>
+            </figcaption>
+          </figure>
+          <figure class="quote sr delay-2">
+            <span class="quote__mark" aria-hidden="true">&ldquo;</span>
+            <p>Ambiente sofisticado, equipe atenciosa e um resultado de tirar o fôlego. É o meu refúgio de elegância na cidade.</p>
+            <figcaption class="quote__author">
+              <span class="avatar" aria-hidden="true">C</span>
+              <span><strong>Camila Rezende</strong><span>Cliente VIP</span></span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA BANNER -->
+    <section class="cta-banner" aria-labelledby="cta-title">
+      <svg class="cta-banner__sunburst" viewBox="0 0 200 200" aria-hidden="true">
+        <g stroke="#CBA55B" stroke-width="0.4">
+          <line x1="100" y1="100" x2="100" y2="0"/><line x1="100" y1="100" x2="141" y2="14"/>
+          <line x1="100" y1="100" x2="186" y2="59"/><line x1="100" y1="100" x2="200" y2="100"/>
+          <line x1="100" y1="100" x2="186" y2="141"/><line x1="100" y1="100" x2="141" y2="186"/>
+          <line x1="100" y1="100" x2="100" y2="200"/><line x1="100" y1="100" x2="59" y2="186"/>
+          <line x1="100" y1="100" x2="14" y2="141"/><line x1="100" y1="100" x2="0" y2="100"/>
+          <line x1="100" y1="100" x2="14" y2="59"/><line x1="100" y1="100" x2="59" y2="14"/>
+        </g>
+      </svg>
+      <div class="container">
+        <h2 id="cta-title" class="sr">Pronta para brilhar?</h2>
+        <p class="sr delay-1">Reserve o seu momento de glamour na Belle Époque e deixe-nos cuidar de cada detalhe.</p>
+        <a href="contato.html" class="btn btn--solid sr delay-2">Agendar Agora</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="index.html" class="brand">
+            <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true" fill="none">
+              <rect x="6" y="6" width="28" height="28" stroke="#CBA55B" stroke-width="1.2" transform="rotate(45 20 20)"/>
+              <rect x="12" y="12" width="16" height="16" stroke="#CBA55B" stroke-width="1.2"/>
+              <circle cx="20" cy="20" r="3" fill="#CBA55B"/>
+            </svg>
+            <span>Belle Époque<small>Salão & Atelier</small></span>
+          </a>
+          <p>O glamour dos anos dourados, traduzido para a sua beleza. Elegância atemporal desde 1924.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Navegação</h4>
+          <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="servicos.html">Serviços</a></li>
+            <li><a href="sobre.html">Sobre</a></li>
+            <li><a href="contato.html">Contato</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Horários</h4>
+          <ul>
+            <li><a>Ter–Sex · 9h–20h</a></li>
+            <li><a>Sábado · 9h–18h</a></li>
+            <li><a>Dom–Seg · Fechado</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contato</h4>
+          <p>Rua das Esmeraldas, 1924<br />Jardim Belle Époque · São Paulo</p>
+          <p><a href="tel:+551133334444">(11) 3333-4444</a></p>
+          <p><a href="https://wa.me/5511999990000">WhatsApp: (11) 99999-0000</a></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="deco-rule"><span class="diamond"></span></div>
+        <p>&copy; <span class="js-year">2025</span> Belle Époque Salão & Atelier · Todos os direitos reservados · Modelo demonstrativo</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

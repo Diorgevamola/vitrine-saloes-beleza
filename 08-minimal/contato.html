@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contato &amp; Agendamento — Norr Studio</title>
+  <meta name="description" content="Agende seu horário no Norr Studio. Formulário de agendamento, endereço, horários, WhatsApp e Instagram." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Pular para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="wrap nav">
+      <a href="index.html" class="brand" aria-label="Norr Studio — página inicial">Norr<span>.</span></a>
+      <nav aria-label="Navegação principal">
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="servicos.html">Serviços</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="contato.html" aria-current="page">Contato</a></li>
+          <li class="nav-cta"><a href="contato.html" class="btn">Agendar</a></li>
+        </ul>
+      </nav>
+      <button class="nav-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="page-hero wrap">
+      <div class="animate-in">
+        <span class="eyebrow">Contato</span>
+        <h1>Reserve um tempo só seu.</h1>
+        <p class="lede">Preencha o pedido de agendamento e nossa equipe confirma o melhor horário por WhatsApp em até um dia útil.</p>
+      </div>
+    </section>
+
+    <section class="section wrap" aria-labelledby="form-heading">
+      <div class="contact-grid">
+
+        <!-- FORM -->
+        <div class="reveal">
+          <h2 id="form-heading" class="visually-hidden">Formulário de agendamento</h2>
+
+          <form id="agendamento-form" novalidate>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="nome">Nome completo</label>
+                <input type="text" id="nome" name="nome" autocomplete="name" required aria-describedby="erro-nome" />
+                <span class="error-msg" id="erro-nome" role="alert"></span>
+              </div>
+              <div class="form-field">
+                <label for="telefone">Telefone (WhatsApp)</label>
+                <input type="tel" id="telefone" name="telefone" autocomplete="tel" placeholder="(11) 90000-0000" required aria-describedby="erro-telefone" />
+                <span class="error-msg" id="erro-telefone" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-field">
+                <label for="servico">Serviço</label>
+                <select id="servico" name="servico" required aria-describedby="erro-servico">
+                  <option value="">Selecione…</option>
+                  <option value="corte">Corte</option>
+                  <option value="coloracao">Coloração</option>
+                  <option value="tratamentos">Tratamentos</option>
+                  <option value="styling">Styling</option>
+                  <option value="consulta">Consulta de imagem</option>
+                </select>
+                <span class="error-msg" id="erro-servico" role="alert"></span>
+              </div>
+              <div class="form-field">
+                <label for="data">Data preferencial</label>
+                <input type="date" id="data" name="data" required aria-describedby="erro-data" />
+                <span class="error-msg" id="erro-data" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="mensagem">Mensagem (opcional)</label>
+              <textarea id="mensagem" name="mensagem" rows="4" placeholder="Conte um pouco sobre o que você procura."></textarea>
+            </div>
+
+            <button type="submit" class="btn">Enviar pedido <span class="arrow" aria-hidden="true">→</span></button>
+          </form>
+
+          <div class="form-success" id="form-success" role="status">
+            <h3>Pedido recebido.</h3>
+            <p>Obrigado. Recebemos seu pedido de agendamento e entraremos em contato pelo WhatsApp em até um dia útil para confirmar seu horário.</p>
+          </div>
+        </div>
+
+        <!-- INFO -->
+        <aside class="contact-info reveal" aria-label="Informações de contato">
+          <div class="info-block">
+            <dl>
+              <div>
+                <dt>Endereço</dt>
+                <dd>Rua das Oliveiras, 142 · Vila Madalena<br />São Paulo · SP · 05433-000</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="info-block">
+            <dt>Horários</dt>
+            <dd>
+              <div class="hours-row"><span>Terça a Sexta</span><span>10h — 20h</span></div>
+              <div class="hours-row"><span>Sábado</span><span>09h — 18h</span></div>
+              <div class="hours-row"><span>Dom · Seg</span><span>Fechado</span></div>
+            </dd>
+          </div>
+
+          <div class="info-block">
+            <dt>Direto com a gente</dt>
+            <dd>
+              <a href="https://wa.me/5511999990000">WhatsApp · (11) 99999-0000</a><br />
+              <a href="https://instagram.com">Instagram · @norrstudio</a><br />
+              <a href="mailto:ola@norrstudio.com.br">ola@norrstudio.com.br</a>
+            </dd>
+          </div>
+        </aside>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="brand">Norr<span>.</span></a>
+          <p>Estúdio de beleza minimalista. Cuidado essencial, estética serena.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Navegação</h4>
+          <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="servicos.html">Serviços</a></li>
+            <li><a href="sobre.html">Sobre</a></li>
+            <li><a href="contato.html">Contato</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contato</h4>
+          <ul>
+            <li><a href="https://wa.me/5511999990000">WhatsApp</a></li>
+            <li><a href="https://instagram.com">Instagram</a></li>
+            <li><a href="mailto:ola@norrstudio.com.br">ola@norrstudio.com.br</a></li>
+            <li>Rua das Oliveiras, 142 · SP</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> Norr Studio. Todos os direitos reservados.</span>
+        <span>São Paulo · Brasil</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

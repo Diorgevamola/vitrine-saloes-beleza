@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Agende seu horário no Raiz & Folha. Endereço, horários, WhatsApp e Instagram do salão botânico.">
+  <title>Contato &amp; Agendamento — Raiz &amp; Folha</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="header">
+    <div class="container">
+      <nav class="nav" aria-label="Navegação principal">
+        <a class="marca" href="index.html" aria-label="Raiz e Folha, página inicial">
+          <svg class="marca__icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 21c0-6 0-9 0-9M12 12c0-4 3-7 8-8 0 5-3 8-8 8zM12 14C9 14 5 12 4 7c4 0 7 3 8 7z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Raiz &amp; Folha
+        </a>
+        <button class="hamburguer" aria-label="Abrir menu" aria-controls="menu-principal" aria-expanded="false"><span></span><span></span><span></span></button>
+        <ul class="nav__links" id="menu-principal">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="servicos.html">Serviços</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="contato.html" aria-current="page">Contato</a></li>
+          <li><a class="btn btn--primario" href="#form-agendamento">Agendar</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <div class="overlay-menu" aria-hidden="true"></div>
+
+  <main id="conteudo">
+    <section class="page-head">
+      <div class="folha-deco folha-deco--1" aria-hidden="true"><svg viewBox="0 0 200 200" fill="currentColor"><path d="M100 10C60 30 40 70 50 120c4 20 18 40 40 60 0-40 0-70 0-90 0-30 5-60 10-80z"/></svg></div>
+      <div class="folha-deco folha-deco--2" aria-hidden="true"><svg viewBox="0 0 200 200" fill="currentColor"><path d="M100 10c40 20 60 60 50 110-4 20-18 40-40 60 0-40 0-70 0-90 0-30-5-60-10-80z"/></svg></div>
+      <div class="container">
+        <span class="olho">Vamos conversar</span>
+        <h1>Agende seu ritual</h1>
+        <p class="lead">Preencha o formulário ou fale direto com a gente. Respondemos rapidinho para confirmar seu horário.</p>
+      </div>
+    </section>
+
+    <section class="bloco">
+      <div class="container">
+        <div class="contato-grid">
+
+          <!-- ===== FORMULÁRIO ===== -->
+          <div class="reveal">
+            <div class="form-card">
+              <form id="form-agendamento" novalidate>
+                <h2 style="font-size:1.6rem;margin-bottom:1.4rem;">Solicitar agendamento</h2>
+
+                <div class="campo">
+                  <label for="nome">Nome completo <span class="obrig" aria-hidden="true">*</span></label>
+                  <input type="text" id="nome" name="nome" autocomplete="name" placeholder="Como podemos te chamar?" aria-describedby="erro-nome" required>
+                  <span class="erro" id="erro-nome" role="alert"></span>
+                </div>
+
+                <div class="campo-duplo">
+                  <div class="campo">
+                    <label for="telefone">Telefone / WhatsApp <span class="obrig" aria-hidden="true">*</span></label>
+                    <input type="tel" id="telefone" name="telefone" autocomplete="tel" placeholder="(11) 99999-0000" aria-describedby="erro-telefone" required>
+                    <span class="erro" id="erro-telefone" role="alert"></span>
+                  </div>
+                  <div class="campo">
+                    <label for="data">Data desejada <span class="obrig" aria-hidden="true">*</span></label>
+                    <input type="date" id="data" name="data" aria-describedby="erro-data" required>
+                    <span class="erro" id="erro-data" role="alert"></span>
+                  </div>
+                </div>
+
+                <div class="campo">
+                  <label for="servico">Serviço <span class="obrig" aria-hidden="true">*</span></label>
+                  <select id="servico" name="servico" aria-describedby="erro-servico" required>
+                    <option value="">Selecione um serviço…</option>
+                    <optgroup label="Cabelo">
+                      <option value="Corte feminino">Corte feminino</option>
+                      <option value="Corte masculino">Corte masculino</option>
+                      <option value="Coloração vegetal">Coloração de origem vegetal</option>
+                      <option value="Mechas conscientes">Mechas &amp; iluminado consciente</option>
+                    </optgroup>
+                    <optgroup label="Tratamentos Naturais">
+                      <option value="Hidratação botânica">Hidratação botânica</option>
+                      <option value="Nutrição com óleos">Nutrição com óleos vegetais</option>
+                      <option value="Reconstrução vegetal">Reconstrução com proteínas vegetais</option>
+                    </optgroup>
+                    <optgroup label="Spa Capilar">
+                      <option value="Ritual spa completo">Ritual spa completo</option>
+                      <option value="Massagem craniana">Massagem craniana relaxante</option>
+                    </optgroup>
+                    <optgroup label="Bem-estar">
+                      <option value="Aromaterapia">Aromaterapia personalizada</option>
+                      <option value="Day spa">Day spa Raiz &amp; Folha</option>
+                    </optgroup>
+                  </select>
+                  <span class="erro" id="erro-servico" role="alert"></span>
+                </div>
+
+                <div class="campo">
+                  <label for="mensagem">Mensagem <span style="font-weight:400;color:var(--texto-suave);">(opcional)</span></label>
+                  <textarea id="mensagem" name="mensagem" placeholder="Conte um pouco sobre seu cabelo, preferências de horário ou qualquer dúvida."></textarea>
+                  <span class="erro" id="erro-mensagem" role="alert"></span>
+                </div>
+
+                <button type="submit" class="btn btn--primario" style="width:100%;justify-content:center;">
+                  Enviar solicitação
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
+              </form>
+
+              <!-- Mensagem de sucesso (sem backend) -->
+              <div class="form-sucesso" id="form-sucesso" role="status" aria-live="polite">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 12l2 2 4-4M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <h3>Solicitação enviada, <span data-nome>tudo certo</span>! 🌿</h3>
+                <p>Recebemos seu pedido de agendamento. Em breve entraremos em contato pelo WhatsApp para confirmar dia e horário. Até logo!</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- ===== INFO ===== -->
+          <div class="reveal" data-delay="1">
+            <div class="info-contato">
+              <div class="info-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.5"/></svg>
+                <div><h3>Endereço</h3><p>Rua das Acácias, 142 — Vila Madalena<br>São Paulo / SP — CEP 05435-010</p></div>
+              </div>
+              <div class="info-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <div><h3>Horários</h3><p>Terça a sexta: 9h às 19h<br>Sábado: 9h às 17h<br>Domingo e segunda: fechado</p></div>
+              </div>
+              <div class="info-item">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.5 15.3L2 22l4.8-1.5A10 10 0 1 0 12 2zm0 2a8 8 0 0 1 0 16 8 8 0 0 1-4-1.1l-.3-.2-2.4.7.7-2.3-.2-.4A8 8 0 0 1 12 4z"/></svg>
+                <div><h3>WhatsApp &amp; redes</h3><p><a href="https://wa.me/5511999990000" target="_blank" rel="noopener">(11) 99999-0000</a><br><a href="mailto:ola@raizefolha.com.br">ola@raizefolha.com.br</a></p>
+                  <div class="info-redes">
+                    <a href="https://wa.me/5511999990000" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.5 15.3L2 22l4.8-1.5A10 10 0 1 0 12 2zm0 2a8 8 0 0 1 0 16 8 8 0 0 1-4-1.1l-.3-.2-2.4.7.7-2.3-.2-.4A8 8 0 0 1 12 4z"/></svg></a>
+                    <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+                  </div>
+                </div>
+              </div>
+              <div class="mapa-falso" role="img" aria-label="Mapa ilustrativo da localização do salão na Vila Madalena">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.5"/></svg>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a class="marca" href="index.html"><svg class="marca__icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 21c0-6 0-9 0-9M12 12c0-4 3-7 8-8 0 5-3 8-8 8zM12 14C9 14 5 12 4 7c4 0 7 3 8 7z" stroke-linecap="round" stroke-linejoin="round"/></svg>Raiz &amp; Folha</a>
+          <p class="footer__sobre">Salão de beleza botânico e spa capilar. Cuidado consciente, produtos naturais e veganos, ambiente tranquilo.</p>
+        </div>
+        <div><h4>Navegação</h4><ul class="footer__links"><li><a href="index.html">Início</a></li><li><a href="servicos.html">Serviços</a></li><li><a href="sobre.html">Sobre</a></li><li><a href="contato.html">Contato</a></li></ul></div>
+        <div><h4>Serviços</h4><ul class="footer__links"><li><a href="servicos.html">Cabelo</a></li><li><a href="servicos.html">Tratamentos Naturais</a></li><li><a href="servicos.html">Spa Capilar</a></li><li><a href="servicos.html">Bem-estar</a></li></ul></div>
+        <div class="footer__contato">
+          <h4>Contato</h4>
+          <p>Rua das Acácias, 142 — Vila Madalena, São Paulo/SP</p>
+          <p>(11) 99999-0000</p>
+          <p>ola@raizefolha.com.br</p>
+          <div class="footer__redes">
+            <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+            <a href="https://wa.me/5511999990000" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.5 15.3L2 22l4.8-1.5A10 10 0 1 0 12 2zm0 2a8 8 0 0 1 0 16 8 8 0 0 1-4-1.1l-.3-.2-2.4.7.7-2.3-.2-.4A8 8 0 0 1 12 4z"/></svg></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__base"><span>© <span data-ano>2025</span> Raiz &amp; Folha. Todos os direitos reservados.</span><span>Feito com cuidado e clorofila 🌿</span></div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

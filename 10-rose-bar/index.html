@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rosé Beauty Bar — Unhas, Cílios, Sobrancelhas e Maquiagem</title>
+  <meta name="description" content="Beauty bar premium em São Paulo. Nail design, extensão de cílios, design de sobrancelhas e maquiagem com acabamento impecável. Agende seu horário." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Italiana&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Pular para o conteúdo</a>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <nav class="nav" aria-label="Navegação principal">
+        <a class="brand" href="index.html" aria-label="Rosé Beauty Bar — página inicial">
+          <span class="brand-mark" aria-hidden="true">R</span>
+          <span class="brand-name">Rosé<small>Beauty Bar</small></span>
+        </a>
+
+        <button class="nav-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-menu">
+          <span></span><span></span><span></span>
+        </button>
+
+        <ul class="nav-links" id="nav-menu">
+          <li><a href="index.html" class="active" aria-current="page">Início</a></li>
+          <li><a href="servicos.html">Serviços</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="contato.html">Contato</a></li>
+          <li class="nav-cta"><a class="btn btn-primary" href="contato.html">Agendar</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <span class="hero-badge reveal-up d1"><span class="dot" aria-hidden="true"></span>Boutique de beleza premium</span>
+          <h1 class="hero-title">
+            <span class="reveal-up d2">Sua beleza,</span>
+            <span class="reveal-up d3 text-metal">com brilho de luxo</span>
+          </h1>
+          <p class="hero-sub reveal-up d4">
+            Unhas impecáveis, cílios deslumbrantes, sobrancelhas perfeitas e maquiagem que realça o seu melhor. Um cantinho rosé feito para você se sentir incrível.
+          </p>
+          <div class="hero-actions reveal-up d5">
+            <a class="btn btn-primary" href="contato.html">Agendar horário</a>
+            <a class="btn btn-ghost" href="servicos.html">Ver serviços</a>
+          </div>
+          <div class="hero-meta reveal-up d6">
+            <div class="stat"><strong>4.9</strong><span>★ avaliação</span></div>
+            <div class="stat"><strong>+8 anos</strong><span>de experiência</span></div>
+            <div class="stat"><strong>+3 mil</strong><span>clientes felizes</span></div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal-up d3">
+          <div class="hero-photo">
+            <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=900&q=80"
+                 alt="Mãos com unhas decoradas em tons nude e rosé sobre fundo claro" loading="eager" />
+          </div>
+          <div class="hero-card">
+            <span class="ring" aria-hidden="true">✦</span>
+            <p><strong>Atendimento exclusivo</strong><br />Higienização rigorosa e produtos premium</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Serviços destaque -->
+    <section class="section" aria-labelledby="svc-title">
+      <div class="container">
+        <div class="section-head center sr">
+          <span class="eyebrow">O que fazemos</span>
+          <h2 class="section-title" id="svc-title">Serviços que valorizam você</h2>
+          <p>Cada detalhe pensado para entregar um resultado elegante, duradouro e cheio de personalidade.</p>
+        </div>
+
+        <div class="cards-grid">
+          <article class="service-card sr">
+            <div class="service-icon" aria-hidden="true">💅</div>
+            <h3>Nail Designer</h3>
+            <p>Alongamento em gel, blindagem, esmaltação em gel e nail art autoral.</p>
+            <p class="price">a partir de R$ 90 <small>/ sessão</small></p>
+          </article>
+
+          <article class="service-card sr delay-1">
+            <div class="service-icon" aria-hidden="true">👁️</div>
+            <h3>Cílios</h3>
+            <p>Volume russo, híbrido e fio a fio para um olhar marcante e natural.</p>
+            <p class="price">a partir de R$ 150 <small>/ aplicação</small></p>
+          </article>
+
+          <article class="service-card sr delay-2">
+            <div class="service-icon" aria-hidden="true">✨</div>
+            <h3>Sobrancelhas</h3>
+            <p>Design com mapeamento, henna e brow lamination para molduras perfeitas.</p>
+            <p class="price">a partir de R$ 60 <small>/ design</small></p>
+          </article>
+
+          <article class="service-card sr delay-3">
+            <div class="service-icon" aria-hidden="true">💄</div>
+            <h3>Maquiagem</h3>
+            <p>Social, noiva e madrinha com acabamento de longa duração e pele iluminada.</p>
+            <p class="price">a partir de R$ 180 <small>/ make</small></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre -->
+    <section class="section" style="background: var(--gradient-soft);" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="about-media sr">
+          <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=800&q=80"
+               alt="Profissional aplicando esmalte em ambiente de salão elegante" loading="lazy" />
+          <span class="about-tag">Desde 2017</span>
+        </div>
+
+        <div class="about-text sr delay-1">
+          <span class="eyebrow">Nossa essência</span>
+          <h2 class="section-title" id="about-title">Um beauty bar feito pra te receber bem</h2>
+          <p style="color: var(--ink-soft); margin-top: 0.8rem;">
+            O Rosé nasceu da vontade de unir técnica de ponta com um ambiente acolhedor e instagramável. Aqui, cada visita é um momento só seu.
+          </p>
+          <ul class="about-list">
+            <li><span class="check" aria-hidden="true">✓</span><span><strong>Profissionais certificadas</strong> em técnicas atuais de beleza.</span></li>
+            <li><span class="check" aria-hidden="true">✓</span><span><strong>Higienização hospitalar</strong> e materiais individuais lacrados.</span></li>
+            <li><span class="check" aria-hidden="true">✓</span><span><strong>Produtos premium</strong> de marcas reconhecidas e veganas.</span></li>
+          </ul>
+          <a class="btn btn-primary" href="sobre.html">Conheça a equipe</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Galeria -->
+    <section class="section" aria-labelledby="gallery-title">
+      <div class="container">
+        <div class="section-head center sr">
+          <span class="eyebrow">Portfólio</span>
+          <h2 class="section-title" id="gallery-title">Trabalhos que falam por si</h2>
+          <p>Uma seleção de transformações feitas com carinho no nosso espaço.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item tall sr" data-label="Nail art rosé">
+            <img src="https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=600&q=80" alt="Unhas com nail art em tons rosé e dourado" loading="lazy" />
+          </figure>
+          <figure class="gallery-item sr delay-1" data-label="Volume russo">
+            <img src="https://images.unsplash.com/photo-1583001931096-959e9a1a6223?auto=format&fit=crop&w=600&q=80" alt="Close de olhos com extensão de cílios volume" loading="lazy" />
+          </figure>
+          <figure class="gallery-item wide sr delay-2" data-label="Maquiagem social">
+            <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=800&q=80" alt="Rosto com maquiagem social iluminada" loading="lazy" />
+          </figure>
+          <figure class="gallery-item sr" data-label="Design de sobrancelhas">
+            <img src="https://images.unsplash.com/photo-1620331317314-7c4b66c2d2f4?auto=format&fit=crop&w=600&q=80" alt="Sobrancelha desenhada com design preciso" loading="lazy" />
+          </figure>
+          <figure class="gallery-item sr delay-1" data-label="Esmaltação nude">
+            <img src="https://images.unsplash.com/photo-1519014816548-bf5fe059798b?auto=format&fit=crop&w=600&q=80" alt="Mãos com esmaltação nude elegante" loading="lazy" />
+          </figure>
+          <figure class="gallery-item wide sr delay-2" data-label="Pele iluminada">
+            <img src="https://images.unsplash.com/photo-1596704017254-9b121068fb31?auto=format&fit=crop&w=800&q=80" alt="Maquiagem com pele iluminada e batom rosado" loading="lazy" />
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Depoimentos -->
+    <section class="section testimonials" aria-labelledby="testi-title">
+      <div class="container">
+        <div class="section-head center sr">
+          <span class="eyebrow">Quem ama, indica</span>
+          <h2 class="section-title" id="testi-title">Palavras das nossas clientes</h2>
+        </div>
+
+        <div class="testi-grid">
+          <article class="testi-card sr">
+            <div class="testi-stars" aria-label="5 de 5 estrelas">★★★★★</div>
+            <blockquote>"Saí de lá me sentindo outra pessoa. Meus cílios ficaram naturais e perfeitos, todo mundo perguntou onde fiz."</blockquote>
+            <div class="testi-person">
+              <span class="testi-avatar" aria-hidden="true">C</span>
+              <div><strong>Camila Andrade</strong><span>Cliente desde 2021</span></div>
+            </div>
+          </article>
+
+          <article class="testi-card sr delay-1">
+            <div class="testi-stars" aria-label="5 de 5 estrelas">★★★★★</div>
+            <blockquote>"Ambiente lindo, atendimento impecável e minhas unhas duram semanas. Virei cliente fiel do Rosé."</blockquote>
+            <div class="testi-person">
+              <span class="testi-avatar" aria-hidden="true">J</span>
+              <div><strong>Juliana Prado</strong><span>Cliente desde 2022</span></div>
+            </div>
+          </article>
+
+          <article class="testi-card sr delay-2">
+            <div class="testi-stars" aria-label="5 de 5 estrelas">★★★★★</div>
+            <blockquote>"Fiz minha make de noiva com elas e foi tudo. Durou o dia inteiro e as fotos ficaram maravilhosas."</blockquote>
+            <div class="testi-person">
+              <span class="testi-avatar" aria-hidden="true">R</span>
+              <div><strong>Renata Lima</strong><span>Noiva 2023</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="cta-band sr">
+          <h2 id="cta-title">Pronta para se sentir incrível?</h2>
+          <p>Reserve seu horário e deixe a gente cuidar de cada detalhe da sua beleza.</p>
+          <div class="hero-actions">
+            <a class="btn btn-light" href="contato.html">Agendar agora</a>
+            <a class="btn btn-ghost" href="servicos.html" style="color:#fff;border-color:rgba(255,255,255,0.6);background:transparent;">Ver tabela de preços</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <span class="brand-name">Rosé<small>Beauty Bar</small></span>
+          <p class="footer-about">Boutique de beleza premium dedicada a realçar a sua confiança com técnica, carinho e um toque rosé.</p>
+        </div>
+        <div>
+          <h4>Navegar</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Início</a></li>
+            <li><a href="servicos.html">Serviços</a></li>
+            <li><a href="sobre.html">Sobre</a></li>
+            <li><a href="contato.html">Contato</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Serviços</h4>
+          <ul class="footer-links">
+            <li><a href="servicos.html">Nail Designer</a></li>
+            <li><a href="servicos.html">Cílios</a></li>
+            <li><a href="servicos.html">Sobrancelhas</a></li>
+            <li><a href="servicos.html">Maquiagem</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contato</h4>
+          <ul class="footer-contact">
+            <li><span aria-hidden="true">📍</span> Rua das Acácias, 245 — Jardins, São Paulo</li>
+            <li><span aria-hidden="true">📱</span> <a href="https://wa.me/5511999999999">(11) 99999-9999</a></li>
+            <li><span aria-hidden="true">📷</span> <a href="https://instagram.com">@rosebeautybar</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year">2026</span> Rosé Beauty Bar. Todos os direitos reservados.</span>
+        <span>Feito com carinho · São Paulo, SP</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

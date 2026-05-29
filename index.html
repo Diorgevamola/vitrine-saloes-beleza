@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Modelos de Sites para Salões de Beleza — Vitrine</title>
+<meta name="description" content="10 modelos de sites profissionais para salões de beleza, barbearias e beauty bars. Escolha um estilo e personalize." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --bg: #0e0d0c;
+    --bg-soft: #16140f;
+    --card: #1b1813;
+    --line: rgba(201, 169, 106, 0.18);
+    --text: #ece6db;
+    --muted: #9c948440;
+    --muted-text: #a59c8b;
+    --gold: #c9a96a;
+    --gold-soft: #e3cd9c;
+    --radius: 18px;
+    --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background:
+      radial-gradient(1200px 600px at 80% -10%, rgba(201, 169, 106, 0.10), transparent 60%),
+      radial-gradient(900px 500px at -10% 20%, rgba(201, 169, 106, 0.06), transparent 55%),
+      var(--bg);
+    color: var(--text);
+    font-family: "Jost", sans-serif;
+    font-weight: 300;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  /* grain overlay */
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.035;
+    z-index: 9999;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+
+  .wrap { max-width: 1240px; margin: 0 auto; padding: 0 28px; }
+
+  /* ---------- HERO ---------- */
+  header.hero {
+    position: relative;
+    padding: clamp(70px, 13vw, 150px) 0 clamp(50px, 8vw, 90px);
+    text-align: center;
+  }
+
+  .eyebrow {
+    font-size: 0.72rem;
+    letter-spacing: 0.42em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 26px;
+    opacity: 0;
+    animation: rise 0.9s var(--ease) 0.1s forwards;
+  }
+
+  h1 {
+    font-family: "Fraunces", serif;
+    font-weight: 300;
+    font-size: clamp(2.6rem, 7vw, 5.4rem);
+    line-height: 1.02;
+    letter-spacing: -0.01em;
+    opacity: 0;
+    animation: rise 0.9s var(--ease) 0.22s forwards;
+  }
+
+  h1 em {
+    font-style: italic;
+    color: var(--gold-soft);
+  }
+
+  .hero p {
+    max-width: 600px;
+    margin: 26px auto 0;
+    color: var(--muted-text);
+    font-size: 1.05rem;
+    opacity: 0;
+    animation: rise 0.9s var(--ease) 0.34s forwards;
+  }
+
+  .hero-meta {
+    display: inline-flex;
+    gap: 30px;
+    margin-top: 40px;
+    flex-wrap: wrap;
+    justify-content: center;
+    opacity: 0;
+    animation: rise 0.9s var(--ease) 0.46s forwards;
+  }
+  .hero-meta div { text-align: center; }
+  .hero-meta strong {
+    display: block;
+    font-family: "Fraunces", serif;
+    font-size: 1.9rem;
+    color: var(--gold);
+    font-weight: 400;
+  }
+  .hero-meta span {
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--muted-text);
+  }
+
+  .divider {
+    width: 1px;
+    height: 44px;
+    background: linear-gradient(var(--gold), transparent);
+    margin: 50px auto 0;
+    opacity: 0;
+    animation: fade 1.2s ease 0.7s forwards;
+  }
+
+  /* ---------- GRID ---------- */
+  section.gallery { padding: 30px 0 90px; }
+
+  .section-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 20px;
+    padding-bottom: 28px;
+    margin-bottom: 46px;
+    border-bottom: 1px solid var(--line);
+    flex-wrap: wrap;
+  }
+  .section-head h2 {
+    font-family: "Fraunces", serif;
+    font-weight: 300;
+    font-size: clamp(1.5rem, 3vw, 2.2rem);
+  }
+  .section-head span {
+    font-size: 0.74rem;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: var(--muted-text);
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+    gap: 26px;
+  }
+
+  .card {
+    position: relative;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    overflow: hidden;
+    text-decoration: none;
+    color: inherit;
+    display: flex;
+    flex-direction: column;
+    opacity: 0;
+    transform: translateY(26px);
+    transition: transform 0.5s var(--ease), border-color 0.4s ease, box-shadow 0.5s ease;
+  }
+  .card.in { opacity: 1; transform: translateY(0); }
+  .card:hover {
+    border-color: rgba(201, 169, 106, 0.5);
+    box-shadow: 0 24px 60px -28px rgba(0, 0, 0, 0.8);
+    transform: translateY(-6px);
+  }
+
+  .swatch {
+    height: 168px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: flex-end;
+    padding: 16px;
+  }
+  .swatch .num {
+    font-family: "Fraunces", serif;
+    font-size: 3.4rem;
+    line-height: 1;
+    font-weight: 300;
+    mix-blend-mode: overlay;
+    color: #fff;
+    opacity: 0.9;
+  }
+  .swatch .tag {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    font-size: 0.62rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    padding: 5px 10px;
+    border-radius: 100px;
+    background: rgba(0, 0, 0, 0.35);
+    backdrop-filter: blur(6px);
+    color: #fff;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+  }
+
+  .card-body { padding: 22px 22px 24px; flex: 1; display: flex; flex-direction: column; }
+  .card-body h3 {
+    font-family: "Fraunces", serif;
+    font-weight: 400;
+    font-size: 1.4rem;
+    margin-bottom: 4px;
+  }
+  .card-body .style {
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 14px;
+  }
+  .card-body p {
+    font-size: 0.92rem;
+    color: var(--muted-text);
+    flex: 1;
+  }
+  .card-cta {
+    margin-top: 20px;
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    font-size: 0.78rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--text);
+  }
+  .card-cta .arrow { transition: transform 0.4s var(--ease); color: var(--gold); }
+  .card:hover .card-cta .arrow { transform: translateX(7px); }
+
+  .dots { display: flex; gap: 7px; margin-top: 16px; }
+  .dots span { width: 16px; height: 16px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.15); }
+
+  /* ---------- FOOTER ---------- */
+  footer {
+    border-top: 1px solid var(--line);
+    padding: 50px 0 70px;
+    text-align: center;
+    color: var(--muted-text);
+    font-size: 0.86rem;
+  }
+  footer strong { color: var(--gold); font-weight: 400; }
+
+  @keyframes rise { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes fade { to { opacity: 1; } }
+
+  @media (max-width: 600px) {
+    .grid { grid-template-columns: 1fr; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before { animation: none !important; transition: none !important; }
+    .card { opacity: 1; transform: none; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Coleção de Modelos · 2026</p>
+    <h1>Sites que fazem<br /><em>salões venderem mais</em></h1>
+    <p>Dez modelos profissionais, cada um com identidade visual própria. Escolha um estilo, personalize com a marca do cliente e entregue um site completo — pronto para receber agendamentos.</p>
+    <div class="hero-meta">
+      <div><strong>10</strong><span>Modelos</span></div>
+      <div><strong>4</strong><span>Páginas cada</span></div>
+      <div><strong>100%</strong><span>Responsivo</span></div>
+    </div>
+    <div class="divider"></div>
+  </div>
+</header>
+
+<section class="gallery">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Escolha um estilo</h2>
+      <span>Clique para abrir o modelo</span>
+    </div>
+
+    <div class="grid" id="grid">
+
+      <a class="card" href="01-luxe-noir/index.html">
+        <div class="swatch" style="background:linear-gradient(135deg,#0d0d0d,#2a241a 70%,#c9a96a);">
+          <span class="tag">Luxo</span><span class="num">01</span>
+        </div>
+        <div class="card-body">
+          <h3>Maison Lumière</h3>
+          <div class="style">Luxe Noir · Dark &amp; Dourado</div>
+          <p>Atelier de beleza premium. Tema escuro elegante com acabamentos dourados — para salões sofisticados de alto padrão.</p>
+          <div class="dots"><span style="background:#0d0d0d"></span><span style="background:#c9a96a"></span><span style="background:#ede8e0"></span></div>
+          <span class="card-cta">Ver modelo <span class="arrow">→</span></span>
+        </div>
+      </a>
+
+      <a class="card" href="02-soft-bloom/index.html">
+        <div class="swatch" style="background:linear-gradient(135deg,#fdf6f0,#e8b4b8 70%,#d98e73);">
+          <span class="tag" style="color:#5a3b3b;background:rgba(255,255,255,.5);border-color:rgba(0,0,0,.1)">Feminino</span><span class="num" style="mix-blend-mode:multiply;color:#b06a6f">02</span>
+        </div>
+        <div class="card-body">
+          <h3>Florescer Studio</h3>
+          <div class="style">Soft Bloom · Romântico</div>
+          <p>Delicado e acolhedor. Tons creme e rosa pó com toques florais — ideal para salões femininos e aconchegantes.</p>
+          <div class="dots"><span style="background:#fdf6f0"></span><span style="background:#e8b4b8"></span><span style="background:#a9b89e"></span></div>
+          <span class="card-cta">Ver modelo <span class="arrow">→</span></span>
+        </div>
+      </a>
+
+      <a class="card" href="03-botanico/index.html">
+        <div class="swatch" style="background:linear-gradient(135deg,#3e4f35,#556b45 60%,#b07c5b);">
+          <span class="tag">Natural</span><span class="num">03</span>
+        </div>
+        <div class="card-body">
+          <h3>Raiz &amp; Folha</h3>
+          <div class="style">Botânico · Orgânico</div>
+          <p>Beleza consciente e natural. Paleta terrosa com folhas e texturas — perfeito para spas capilares e produtos veganos.</p>
+          <div class="dots"><span style="background:#3e4f35"></span><span style="background:#b07c5b"></span><span style="background:#e9e3d5"></span></div>
+          <span class="card-cta">Ver modelo <span class="arrow">→</span></span>
+        </div>
+      </a>
+
+      <a class="card" href="04-editorial/index.html">
+        <div class="swatch" style="background:linear-gradient(135deg,#111,#111 55%,#ff3b2e);">
+          <span class="tag">Fashion</span><span class="num">04</span>
+        </div>
+        <div class="card-body">
+          <h3>AVANT Salão</h3>
+          <div class="style">Editorial · Alta Moda</div>
+          <p>Vibe de capa de revista. Preto e branco de alto contraste com acento vermelho e tipografia gigante — ousado e moderno.</p>
+          <div class="dots"><span style="background:#111"></span><span style="background:#ff3b2e"></span><span style="background:#fff"></span></div>
+          <span class="card-cta">Ver modelo <span class="arrow">→</span></span>
+        </div>
+      </a>
+
+      <a class="card" href="05-art-deco/index.html">
+        <div class="swatch" style="background:linear-gradient(135deg,#0e4d3c,#103b30 60%,#cba55b);">
+          <span class="tag">Glam</span><span class="num">05</span>
+        </div>
+        <div class="card-body">
+          <h3>Belle Époque</h3>
+          <div class="style">Art Déco · Vintage</div>
+          <p>Glamour anos 20. Verde esmeralda e dourado com padrões geométricos — sofisticação clássica para noivas e eventos.</p>
+          <div class="dots"><span style="background:#0e4d3c"></span><span style="background:#cba55b"></span><span style="background:#101010"></span></div>
+          <span class="card-cta">Ver modelo <span class="arrow">→</span></span>
+        </div>
+      </a>
+
+      <a class="card" href="06-barbearia/index.html">
+        <div class="swatch" style="background:linear-gradient(135deg,#1a1714,#5a3a28 65%,#c8772e);">
+          <span class="tag">Masculino</span><span class="num">06</span>
+        </div>
+        <div class="card-body">
+          <h3>Barbearia Império</h3>
+          <div class="style">Industrial · Vintage</div>
+          <p>Robusta e tradicional. Tons de carvão, couro e cobre com texturas industriais — feita para barbearias de respeito.</p>
+          <div class="dots"><span style="background:#1a1714"></span><span style="background:#c8772e"></span><span style="background:#5a3a28"></span></div>
+          <span class="card-cta">Ver modelo <span class="arrow">→</span></span>
+        </div>
+      </a>
+
+      <a class="card" href="07-vibrante/index.html">
+        <div class="swatch" style="background:linear-gradient(135deg,#ff2d78,#7a33ff 55%,#00d4ff);">
+          <span class="tag">Jovem</span><span class="num">07</span>
+        </div>
+        <div class="card-body">
+          <h3>GLOSS Studio</h3>
+          <div class="style">Vibrante · Y2K</div>
+          <p>Energia jovem e antenada. Gradientes vivos e formas animadas — ideal para studios de unhas, cílios e público jovem.</p>
+          <div class="dots"><span style="background:#ff2d78"></span><span style="background:#7a33ff"></span><span style="background:#00d4ff"></span></div>
+          <span class="card-cta">Ver modelo <span class="arrow">→</span></span>
+        </div>
+      </a>
+
+      <a class="card" href="08-minimal/index.html">
+        <div class="swatch" style="background:linear-gradient(135deg,#fafaf8,#e5dfd6 70%,#cfc7ba);">
+          <span class="tag" style="color:#222;background:rgba(255,255,255,.55);border-color:rgba(0,0,0,.1)">Clean</span><span class="num" style="mix-blend-mode:multiply;color:#9a9286">08</span>
+        </div>
+        <div class="card-body">
+          <h3>Norr Studio</h3>
+          <div class="style">Minimal · Escandinavo</div>
+          <p>Sofisticação silenciosa. Muito espaço em branco, tipografia serifada fina e fotos grandes — elegância pela simplicidade.</p>
+          <div class="dots"><span style="background:#fafaf8"></span><span style="background:#e5dfd6"></span><span style="background:#1b1b1a"></span></div>
+          <span class="card-cta">Ver modelo <span class="arrow">→</span></span>
+        </div>
+      </a>
+
+      <a class="card" href="09-boho/index.html">
+        <div class="swatch" style="background:linear-gradient(135deg,#c0653f,#d9a441 70%,#f3e9dc);">
+          <span class="tag">Aconchegante</span><span class="num" style="mix-blend-mode:multiply;color:#8a3f24">09</span>
+        </div>
+        <div class="card-body">
+          <h3>Terra Bela</h3>
+          <div class="style">Boho · Terracota</div>
+          <p>Caloroso e artesanal. Terracota e mostarda com arcos e texturas terrosas — natural-chique e acolhedor.</p>
+          <div class="dots"><span style="background:#c0653f"></span><span style="background:#d9a441"></span><span style="background:#6f4a37"></span></div>
+          <span class="card-cta">Ver modelo <span class="arrow">→</span></span>
+        </div>
+      </a>
+
+      <a class="card" href="10-rose-bar/index.html">
+        <div class="swatch" style="background:linear-gradient(135deg,#b76e79,#d8a0a8 60%,#f1e3dc);">
+          <span class="tag" style="color:#6b2f37;background:rgba(255,255,255,.5);border-color:rgba(0,0,0,.1)">Chique</span><span class="num" style="mix-blend-mode:soft-light;color:#fff">10</span>
+        </div>
+        <div class="card-body">
+          <h3>Rosé Beauty Bar</h3>
+          <div class="style">Beauty Bar · Rosé Gold</div>
+          <p>Glam moderno e instagramável. Rosé gold e champagne com brilhos sutis — para nail bars, cílios e maquiagem.</p>
+          <div class="dots"><span style="background:#b76e79"></span><span style="background:#f1e3dc"></span><span style="background:#7a3b3b"></span></div>
+          <span class="card-cta">Ver modelo <span class="arrow">→</span></span>
+        </div>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>Cada modelo inclui <strong>Home, Serviços, Sobre e Contato</strong> com agendamento — responsivo, animado e pronto para personalizar.</p>
+  </div>
+</footer>
+
+<script>
+  // Stagger reveal dos cards
+  var cards = document.querySelectorAll(".card");
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function (entries, obs) {
+      entries.forEach(function (e, i) {
+        if (e.isIntersecting) {
+          var el = e.target;
+          var idx = Array.prototype.indexOf.call(cards, el);
+          el.style.transitionDelay = (idx % 3) * 90 + "ms";
+          el.classList.add("in");
+          obs.unobserve(el);
+        }
+      });
+    }, { threshold: 0.12 });
+    cards.forEach(function (c) { io.observe(c); });
+  } else {
+    cards.forEach(function (c) { c.classList.add("in"); });
+  }
+</script>
+</body>
+</html>

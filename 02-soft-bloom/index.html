@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Florescer Studio — Salão de Beleza Acolhedor</title>
+  <meta name="description" content="Florescer Studio: um refúgio de beleza e bem-estar feminino. Cabelo, unhas, estética facial e sobrancelhas com carinho e delicadeza.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container">
+      <a class="logo" href="index.html" aria-label="Florescer Studio — página inicial">
+        <svg class="flor-icone" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <g fill="#D98E73">
+            <ellipse cx="20" cy="9" rx="5.5" ry="8"/>
+            <ellipse cx="20" cy="31" rx="5.5" ry="8"/>
+            <ellipse cx="9" cy="20" rx="8" ry="5.5"/>
+            <ellipse cx="31" cy="20" rx="8" ry="5.5"/>
+          </g>
+          <circle cx="20" cy="20" r="5" fill="#E8B4B8"/>
+        </svg>
+        Florescer <span>Studio</span>
+      </a>
+
+      <nav aria-label="Navegação principal">
+        <ul class="nav-lista" id="menu">
+          <li><a href="index.html" class="ativo" aria-current="page">Início</a></li>
+          <li><a href="servicos.html">Serviços</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="contato.html">Contato</a></li>
+          <li class="nav-cta"><a class="btn btn-primario" href="contato.html">Agendar</a></li>
+        </ul>
+      </nav>
+
+      <button class="hamburguer" aria-label="Abrir menu" aria-controls="menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="blob flutua" style="width:280px;height:280px;background:radial-gradient(circle,#F4D8DA,transparent 70%);top:-60px;right:-40px;"></div>
+      <div class="blob flutua-lento" style="width:220px;height:220px;background:radial-gradient(circle,#CBD6C2,transparent 70%);bottom:-40px;left:-60px;"></div>
+      <svg class="petala flutua" style="top:120px;left:6%;width:46px;" viewBox="0 0 40 40" aria-hidden="true"><ellipse cx="20" cy="20" rx="8" ry="16" fill="#E8B4B8" opacity="0.5"/></svg>
+
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-conteudo">
+            <span class="hero-tag" data-anim="1"><span class="ponto"></span> Um refúgio de beleza e bem-estar</span>
+            <h1 data-anim="2">Onde sua beleza <span class="destaque">floresce</span> com delicadeza</h1>
+            <p data-anim="3">No Florescer Studio cada atendimento é um momento só seu — pensado com carinho, profissionais apaixonadas e o cuidado que você merece.</p>
+            <div class="hero-acoes" data-anim="4">
+              <a class="btn btn-primario btn-grande" href="contato.html">Agende seu momento ✦</a>
+              <a class="btn btn-secundario btn-grande" href="servicos.html">Ver serviços</a>
+            </div>
+            <div class="hero-mini" data-anim="5">
+              <div class="stat"><strong>+12</strong><span>anos cuidando de você</span></div>
+              <div class="stat"><strong>+4 mil</strong><span>clientes felizes</span></div>
+              <div class="stat"><strong>4,9★</strong><span>avaliação média</span></div>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="hero-foto">
+              <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=900&q=80" alt="Cliente recebendo cuidado capilar em ambiente acolhedor" loading="eager">
+            </div>
+            <div class="hero-card-flutuante flutua">
+              <div class="circulo" aria-hidden="true">🌸</div>
+              <div>
+                <strong>Atendimento aconchegante</strong>
+                <span>com hora marcada</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVIÇOS EM DESTAQUE -->
+    <section class="secao secao-alt">
+      <div class="container">
+        <div class="secao-cabecalho reveal">
+          <span class="eyebrow">Nossos cuidados</span>
+          <h2>Serviços feitos com <span class="italico">amor</span></h2>
+          <p>Tudo o que você precisa para se sentir radiante, em um só lugar acolhedor.</p>
+        </div>
+
+        <div class="servicos-grid">
+          <article class="servico-card reveal">
+            <div class="servico-icone" aria-hidden="true">💇‍♀️</div>
+            <h3>Cabelo</h3>
+            <p>Cortes, coloração, mechas e tratamentos que realçam o seu brilho natural.</p>
+            <a class="link-saiba" href="servicos.html">Saiba mais <span>→</span></a>
+          </article>
+          <article class="servico-card reveal atraso-1">
+            <div class="servico-icone" aria-hidden="true">💅</div>
+            <h3>Manicure &amp; Pedicure</h3>
+            <p>Unhas impecáveis, esmaltação em gel e spa dos pés num clima de relaxamento.</p>
+            <a class="link-saiba" href="servicos.html">Saiba mais <span>→</span></a>
+          </article>
+          <article class="servico-card reveal atraso-2">
+            <div class="servico-icone" aria-hidden="true">✨</div>
+            <h3>Estética Facial</h3>
+            <p>Limpeza de pele, hidratação profunda e protocolos que iluminam o rosto.</p>
+            <a class="link-saiba" href="servicos.html">Saiba mais <span>→</span></a>
+          </article>
+          <article class="servico-card reveal atraso-3">
+            <div class="servico-icone" aria-hidden="true">🌷</div>
+            <h3>Sobrancelhas</h3>
+            <p>Design personalizado, henna e laminação para um olhar harmonioso.</p>
+            <a class="link-saiba" href="servicos.html">Saiba mais <span>→</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE CURTO -->
+    <section class="secao">
+      <div class="container">
+        <div class="sobre-curto">
+          <div class="sobre-imagens reveal">
+            <div class="sobre-img-principal">
+              <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=700&q=80" alt="Interior delicado do Florescer Studio com flores e luz suave" loading="lazy">
+            </div>
+            <div class="sobre-selo">
+              <span>desde</span>
+              <strong>2012</strong>
+            </div>
+          </div>
+
+          <div class="sobre-texto reveal atraso-1">
+            <span class="eyebrow">Quem somos</span>
+            <h2>Um espaço criado para você <span class="italico">desacelerar</span></h2>
+            <p>O Florescer Studio nasceu do sonho de oferecer mais que beleza: um momento de pausa, escuta e carinho. Cada detalhe — do aroma à música — foi pensado para acolher.</p>
+            <div class="sobre-valores">
+              <div class="valor-item"><span class="check" aria-hidden="true">✓</span> Produtos veganos</div>
+              <div class="valor-item"><span class="check" aria-hidden="true">✓</span> Profissionais apaixonadas</div>
+              <div class="valor-item"><span class="check" aria-hidden="true">✓</span> Ambiente higienizado</div>
+              <div class="valor-item"><span class="check" aria-hidden="true">✓</span> Atendimento exclusivo</div>
+            </div>
+            <a class="btn btn-primario" href="sobre.html">Conheça nossa história</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERIA -->
+    <section class="secao secao-alt">
+      <div class="container">
+        <div class="secao-cabecalho reveal">
+          <span class="eyebrow">Inspiração</span>
+          <h2>Momentos que <span class="italico">florescem</span> aqui</h2>
+          <p>Um pouquinho do nosso dia a dia e dos resultados que nos enchem de orgulho.</p>
+        </div>
+
+        <div class="galeria-grid reveal">
+          <div class="galeria-item galeria-grande">
+            <img src="https://images.unsplash.com/photo-1457972729786-0411a3b2b626?auto=format&fit=crop&w=800&q=80" alt="Penteado delicado finalizado no salão" loading="lazy">
+          </div>
+          <div class="galeria-item">
+            <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=500&q=80" alt="Unhas com esmaltação em gel rosada" loading="lazy">
+          </div>
+          <div class="galeria-item galeria-alta">
+            <img src="https://images.unsplash.com/photo-1620331317314-5d652d49a36b?auto=format&fit=crop&w=500&q=80" alt="Cuidados de estética facial" loading="lazy">
+          </div>
+          <div class="galeria-item">
+            <img src="https://images.unsplash.com/photo-1519014816548-bf5fe059798b?auto=format&fit=crop&w=500&q=80" alt="Coloração de cabelo sendo aplicada" loading="lazy">
+          </div>
+          <div class="galeria-item">
+            <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=500&q=80" alt="Flores rosadas decorando o ambiente" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DEPOIMENTOS -->
+    <section class="secao">
+      <div class="container">
+        <div class="secao-cabecalho reveal">
+          <span class="eyebrow">Quem ama, conta</span>
+          <h2>O carinho de quem <span class="italico">floresce</span> conosco</h2>
+        </div>
+
+        <div class="depoimentos-grid">
+          <blockquote class="depoimento reveal">
+            <span class="aspas" aria-hidden="true">&ldquo;</span>
+            <div class="estrelas" aria-label="5 de 5 estrelas">★★★★★</div>
+            <p>Saio de lá sempre renovada. É muito mais que um salão — é um abraço. Me sinto vista e cuidada de verdade.</p>
+            <div class="depoimento-autor">
+              <div class="avatar" aria-hidden="true">M</div>
+              <div><strong>Mariana Lopes</strong><span>Cliente há 5 anos</span></div>
+            </div>
+          </blockquote>
+
+          <blockquote class="depoimento reveal atraso-1">
+            <span class="aspas" aria-hidden="true">&ldquo;</span>
+            <div class="estrelas" aria-label="5 de 5 estrelas">★★★★★</div>
+            <p>O cuidado com as sobrancelhas mudou meu olhar completamente. Profissionais atentas e ambiente lindo e acolhedor.</p>
+            <div class="depoimento-autor">
+              <div class="avatar" aria-hidden="true">C</div>
+              <div><strong>Camila Rezende</strong><span>Cliente há 2 anos</span></div>
+            </div>
+          </blockquote>
+
+          <blockquote class="depoimento reveal atraso-2">
+            <span class="aspas" aria-hidden="true">&ldquo;</span>
+            <div class="estrelas" aria-label="5 de 5 estrelas">★★★★★</div>
+            <p>Indico de olhos fechados. A coloração ficou perfeita e o atendimento, impecável do início ao fim. Voltarei sempre!</p>
+            <div class="depoimento-autor">
+              <div class="avatar" aria-hidden="true">B</div>
+              <div><strong>Beatriz Andrade</strong><span>Cliente há 3 anos</span></div>
+            </div>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA FAIXA -->
+    <section class="cta-faixa">
+      <div class="container">
+        <div class="cta-caixa reveal">
+          <svg class="petala flutua" style="top:20px;right:40px;width:60px;" viewBox="0 0 40 40" aria-hidden="true"><ellipse cx="20" cy="20" rx="8" ry="16" fill="#fff" opacity="0.25"/></svg>
+          <h2>Pronta para o seu momento de florescer?</h2>
+          <p>Reserve seu horário e deixe que a gente cuide de você com todo o carinho que você merece.</p>
+          <a class="btn btn-primario btn-grande" href="contato.html">Agende seu momento</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="blob" style="width:300px;height:300px;background:radial-gradient(circle,rgba(232,180,184,0.15),transparent 70%);top:-80px;right:-60px;"></div>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-sobre">
+          <a class="logo" href="index.html">Florescer <span>Studio</span></a>
+          <p>Um refúgio de beleza e bem-estar feminino, onde cada cliente é tratada com carinho e exclusividade.</p>
+          <div class="footer-social">
+            <a href="https://instagram.com" aria-label="Instagram do Florescer Studio">📷</a>
+            <a href="https://wa.me/5511999990000" aria-label="WhatsApp do Florescer Studio">💬</a>
+            <a href="https://facebook.com" aria-label="Facebook do Florescer Studio">👍</a>
+          </div>
+        </div>
+
+        <div>
+          <h4>Navegação</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Início</a></li>
+            <li><a href="servicos.html">Serviços</a></li>
+            <li><a href="sobre.html">Sobre nós</a></li>
+            <li><a href="contato.html">Contato</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Serviços</h4>
+          <ul class="footer-links">
+            <li><a href="servicos.html">Cabelo</a></li>
+            <li><a href="servicos.html">Manicure &amp; Pedicure</a></li>
+            <li><a href="servicos.html">Estética Facial</a></li>
+            <li><a href="servicos.html">Sobrancelhas</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Contato</h4>
+          <ul class="footer-contato">
+            <li><span class="ico" aria-hidden="true">📍</span> Rua das Camélias, 234 — Jardim Primavera, São Paulo/SP</li>
+            <li><span class="ico" aria-hidden="true">📞</span> <a href="tel:+5511999990000">(11) 99999-0000</a></li>
+            <li><span class="ico" aria-hidden="true">🕊️</span> Ter a Sáb · 9h às 19h</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-base">
+        <span>© <span data-ano>2024</span> Florescer Studio. Feito com carinho. 🌸</span>
+        <span>Modelo demonstrativo · Política de Privacidade</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

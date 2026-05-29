@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contato &amp; Agendamento — AVANT Salão</title>
+  <meta name="description" content="Agende seu horário no AVANT Salão. Formulário de agendamento, endereço, horários, WhatsApp e Instagram.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Black&family=Libre+Franklin:ital,wght@0,300;0,400;0,500;0,700;0,800;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Pular para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="wrap nav">
+      <a href="index.html" class="brand" aria-label="AVANT Salão — página inicial">AVANT<span class="dot">.</span></a>
+      <nav aria-label="Navegação principal">
+        <ul class="nav-list" id="nav-list">
+          <li><a class="nav-link" href="index.html">Início</a></li>
+          <li><a class="nav-link" href="servicos.html">Serviços</a></li>
+          <li><a class="nav-link" href="sobre.html">Sobre</a></li>
+          <li><a class="nav-link" href="contato.html" aria-current="page">Contato</a></li>
+          <li class="nav-cta"><a class="btn" href="#agendamento-form">Agendar</a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-list">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="page-hero">
+      <div class="wrap">
+        <div class="page-hero__top">
+          <p class="eyebrow">Agendamento</p>
+          <p class="eyebrow">Resposta em até 24h</p>
+        </div>
+        <h1 class="display">Contato</h1>
+        <p class="page-hero__lead">Preencha o formulário ou chame no WhatsApp. Confirmamos seu horário e tiramos qualquer dúvida antes da visita.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="contact-grid">
+
+          <!-- FORMULÁRIO -->
+          <div>
+            <p class="section-num reveal">01</p>
+            <h2 class="reveal" style="font-size:clamp(2rem,5vw,3.5rem);margin:0.75rem 0 2rem;">Reserve seu <span class="accent">horário</span></h2>
+
+            <form id="agendamento-form" class="reveal" data-delay="1" novalidate>
+              <div class="form-group">
+                <label for="nome">Nome completo <span class="req" aria-hidden="true">*</span></label>
+                <input class="form-control" type="text" id="nome" name="nome" autocomplete="name" required aria-required="true">
+                <span class="error-msg">Informe seu nome (mínimo 2 letras).</span>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="telefone">Telefone <span class="req" aria-hidden="true">*</span></label>
+                  <input class="form-control" type="tel" id="telefone" name="telefone" autocomplete="tel" placeholder="(11) 99999-0000" required aria-required="true">
+                  <span class="error-msg">Informe um telefone válido.</span>
+                </div>
+                <div class="form-group">
+                  <label for="data">Data desejada <span class="req" aria-hidden="true">*</span></label>
+                  <input class="form-control" type="date" id="data" name="data" required aria-required="true">
+                  <span class="error-msg">Escolha uma data.</span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="servico">Serviço <span class="req" aria-hidden="true">*</span></label>
+                <select class="form-control" id="servico" name="servico" required aria-required="true">
+                  <option value="">Selecione um serviço</option>
+                  <option value="corte">Corte &amp; Styling</option>
+                  <option value="coloracao">Coloração Criativa</option>
+                  <option value="tratamento">Tratamentos</option>
+                  <option value="penteado">Penteados</option>
+                  <option value="consultoria">Consultoria / Outro</option>
+                </select>
+                <span class="error-msg">Escolha um serviço.</span>
+              </div>
+
+              <div class="form-group">
+                <label for="mensagem">Mensagem</label>
+                <textarea class="form-control" id="mensagem" name="mensagem" placeholder="Conte sua ideia, referências, histórico de química…"></textarea>
+              </div>
+
+              <button type="submit" class="btn">Enviar agendamento</button>
+            </form>
+
+            <div id="form-success" class="form-success" role="status" aria-live="polite">
+              <h3>Agendamento recebido!</h3>
+              <p>Obrigada pelo contato. Nossa equipe vai confirmar seu horário pelo telefone informado em até 24 horas. Até já!</p>
+            </div>
+          </div>
+
+          <!-- INFORMAÇÕES -->
+          <aside class="contact-info">
+            <p class="section-num reveal">02</p>
+            <h2 class="reveal" style="font-size:clamp(2rem,5vw,3.5rem);margin:0.75rem 0 2rem;">O <span class="accent">atelier</span></h2>
+
+            <dl class="reveal" data-delay="1">
+              <div>
+                <dt>Endereço</dt>
+                <dd>Rua Harmonia, 880 — Vila Madalena<br>São Paulo · SP · 05435-000</dd>
+              </div>
+              <div>
+                <dt>WhatsApp</dt>
+                <dd><a href="https://wa.me/5511999990000" target="_blank" rel="noopener">(11) 99999-0000</a></dd>
+              </div>
+              <div>
+                <dt>Instagram</dt>
+                <dd><a href="https://instagram.com" target="_blank" rel="noopener">@avant.salao</a></dd>
+              </div>
+              <div>
+                <dt>E-mail</dt>
+                <dd><a href="mailto:ola@avantsalao.com.br">ola@avantsalao.com.br</a></dd>
+              </div>
+            </dl>
+
+            <div class="reveal" data-delay="2" style="margin-top:2rem;">
+              <dt class="contact-info" style="font-family:var(--font-display);color:var(--accent);text-transform:uppercase;font-size:0.9rem;letter-spacing:0.05em;margin-bottom:0.75rem;">Horários</dt>
+              <ul class="hours-list">
+                <li><span>Segunda</span> <span>Fechado</span></li>
+                <li><span>Terça – Sexta</span> <span>10h – 20h</span></li>
+                <li><span>Sábado</span> <span>9h – 18h</span></li>
+                <li><span>Domingo</span> <span>Fechado</span></li>
+              </ul>
+            </div>
+
+            <div class="social-row reveal" data-delay="2">
+              <a href="https://wa.me/5511999990000" target="_blank" rel="noopener">WhatsApp</a>
+              <a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a>
+            </div>
+          </aside>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="footer__big">AVANT<span class="dot">.</span></p>
+      <div class="footer__cols">
+        <div class="footer__col">
+          <h4>Navegação</h4>
+          <a href="index.html">Início</a>
+          <a href="servicos.html">Serviços</a>
+          <a href="sobre.html">Sobre</a>
+          <a href="contato.html">Contato</a>
+        </div>
+        <div class="footer__col">
+          <h4>Endereço</h4>
+          <p>Rua Harmonia, 880</p>
+          <p>Vila Madalena · São Paulo</p>
+        </div>
+        <div class="footer__col">
+          <h4>Horários</h4>
+          <p>Ter–Sex · 10h às 20h</p>
+          <p>Sáb · 9h às 18h</p>
+        </div>
+        <div class="footer__col">
+          <h4>Social</h4>
+          <a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://wa.me/5511999990000" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© <span data-year>2026</span> AVANT Salão</span>
+        <span>Cabelo é editorial</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

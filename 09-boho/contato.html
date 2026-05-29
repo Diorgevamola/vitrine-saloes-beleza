@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contato & Agendamento — Terra Bela Salão de Beleza</title>
+  <meta name="description" content="Agende seu horário no Terra Bela. Veja endereço, horários de funcionamento, WhatsApp e Instagram do nosso salão boho e acolhedor." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Mulish:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main" style="position:absolute;left:-999px;top:0;background:var(--terracota);color:#fff;padding:.7rem 1rem;border-radius:0 0 8px 0;z-index:200;" onfocus="this.style.left='0'" onblur="this.style.left='-999px'">Pular para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="container">
+      <nav class="nav" aria-label="Navegação principal">
+        <a class="brand" href="index.html" aria-label="Terra Bela — página inicial">
+          <svg class="brand__mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+            <circle cx="24" cy="24" r="11" fill="#C0653F" />
+            <g stroke="#D9A441" stroke-width="2.4" stroke-linecap="round">
+              <line x1="24" y1="3" x2="24" y2="9" /><line x1="24" y1="39" x2="24" y2="45" />
+              <line x1="3" y1="24" x2="9" y2="24" /><line x1="39" y1="24" x2="45" y2="24" />
+              <line x1="9" y1="9" x2="13" y2="13" /><line x1="35" y1="35" x2="39" y2="39" />
+              <line x1="39" y1="9" x2="35" y2="13" /><line x1="13" y1="35" x2="9" y2="39" />
+            </g>
+          </svg>
+          <strong>Terra <span>Bela</span></strong>
+        </a>
+        <button class="nav__toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-principal">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav__links" id="menu-principal">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="servicos.html">Serviços</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="contato.html" class="is-active" aria-current="page">Contato</a></li>
+          <li><a href="#agendamento-form" class="btn btn--primary">Agendar</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <svg class="page-hero__sun" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="46" fill="#D9A441"/><g stroke="#C0653F" stroke-width="3" stroke-linecap="round"><line x1="100" y1="22" x2="100" y2="46"/><line x1="100" y1="154" x2="100" y2="178"/><line x1="22" y1="100" x2="46" y2="100"/><line x1="154" y1="100" x2="178" y2="100"/></g></svg>
+      <div class="container">
+        <p class="breadcrumb"><a href="index.html">Início</a> / Contato</p>
+        <h1>Vamos nos encontrar</h1>
+        <p>Preencha o formulário para solicitar seu agendamento ou fale com a gente pelo WhatsApp. Será um prazer receber você.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="contact__grid">
+
+          <!-- FORMULÁRIO -->
+          <div class="sr">
+            <div class="form-card">
+              <form id="agendamento-form" novalidate aria-label="Formulário de agendamento">
+                <h2 class="section-title" style="font-size:1.7rem;margin-bottom:1.4rem;">Solicitar agendamento</h2>
+
+                <div class="field" data-field="nome">
+                  <label for="nome">Nome completo <span class="req" aria-hidden="true">*</span></label>
+                  <input type="text" id="nome" name="nome" autocomplete="name" placeholder="Como podemos te chamar?" required aria-required="true" />
+                  <span class="field__error" role="alert"></span>
+                </div>
+
+                <div class="field-row">
+                  <div class="field" data-field="telefone">
+                    <label for="telefone">Telefone / WhatsApp <span class="req" aria-hidden="true">*</span></label>
+                    <input type="tel" id="telefone" name="telefone" inputmode="tel" autocomplete="tel" placeholder="(11) 99999-8888" required aria-required="true" />
+                    <span class="field__error" role="alert"></span>
+                  </div>
+                  <div class="field" data-field="data">
+                    <label for="data">Data preferida <span class="req" aria-hidden="true">*</span></label>
+                    <input type="date" id="data" name="data" required aria-required="true" />
+                    <span class="field__error" role="alert"></span>
+                  </div>
+                </div>
+
+                <div class="field" data-field="servico">
+                  <label for="servico">Serviço desejado <span class="req" aria-hidden="true">*</span></label>
+                  <select id="servico" name="servico" required aria-required="true">
+                    <option value="">Selecione um serviço</option>
+                    <optgroup label="Cabelo">
+                      <option value="corte-autoral">Corte Autoral</option>
+                      <option value="escova">Escova Modeladora</option>
+                      <option value="hidratacao">Hidratação Profunda</option>
+                      <option value="penteado">Penteado para Eventos</option>
+                    </optgroup>
+                    <optgroup label="Coloração Natural">
+                      <option value="henna">Coloração com Henna</option>
+                      <option value="brancos">Cobertura de Brancos Natural</option>
+                      <option value="iluminado">Iluminado com Argila</option>
+                    </optgroup>
+                    <optgroup label="Estética">
+                      <option value="limpeza-pele">Limpeza de Pele Profunda</option>
+                      <option value="sobrancelhas">Design de Sobrancelhas</option>
+                      <option value="facial">Revitalização Facial</option>
+                    </optgroup>
+                    <optgroup label="Massagem & Bem-estar">
+                      <option value="relaxante">Massagem Relaxante</option>
+                      <option value="aromaterapia">Ritual de Aromaterapia</option>
+                      <option value="dayspa">Day Spa Terra Bela</option>
+                    </optgroup>
+                  </select>
+                  <span class="field__error" role="alert"></span>
+                </div>
+
+                <div class="field" data-field="mensagem">
+                  <label for="mensagem">Mensagem (opcional)</label>
+                  <textarea id="mensagem" name="mensagem" placeholder="Conte um pouco sobre o que você procura, horário de preferência, etc."></textarea>
+                </div>
+
+                <button type="submit" class="btn btn--primary" style="width:100%;justify-content:center;">
+                  Enviar solicitação
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+                </button>
+                <p style="font-size:.82rem;color:var(--texto-suave);margin-top:1rem;text-align:center;">Você receberá uma confirmação pelo WhatsApp em até 1 dia útil.</p>
+              </form>
+
+              <!-- SUCESSO -->
+              <div class="form-success" id="form-success" role="status" aria-live="polite">
+                <div class="form-success__icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg>
+                </div>
+                <h3>Solicitação enviada!</h3>
+                <p>Obrigada por escolher o Terra Bela. Em breve entraremos em contato pelo WhatsApp para confirmar o seu horário. 🌿</p>
+                <p style="margin-top:1.4rem;"><a href="index.html" class="btn btn--ghost">Voltar ao início</a></p>
+              </div>
+            </div>
+          </div>
+
+          <!-- INFORMAÇÕES -->
+          <aside class="sr sr--delay-1" aria-label="Informações de contato">
+            <div class="info-card">
+              <h3>Onde estamos</h3>
+              <div class="info-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span><strong>Endereço</strong>Rua das Acácias, 240<br />Jardim Sol Poente — São Paulo/SP<br />CEP 04500-000</span>
+              </div>
+              <div class="info-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                <span><strong>Telefone</strong><a href="tel:+551133224455">(11) 3322-4455</a></span>
+              </div>
+              <div class="info-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m2 7 10 6 10-6"/></svg>
+                <span><strong>E-mail</strong><a href="mailto:ola@terrabela.com.br">ola@terrabela.com.br</a></span>
+              </div>
+            </div>
+
+            <div class="info-card">
+              <h3>Horário de funcionamento</h3>
+              <ul class="hours-list">
+                <li><strong>Terça a Sexta</strong><span>09h — 19h</span></li>
+                <li><strong>Sábado</strong><span>09h — 17h</span></li>
+                <li><strong>Domingo & Segunda</strong><span>Fechado</span></li>
+              </ul>
+              <div class="social-links">
+                <a href="https://wa.me/5511999998888" aria-label="Fale conosco no WhatsApp">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.7-.84-2-.94s-.46-.15-.66.15-.76.94-.93 1.13-.34.22-.63.07a8.1 8.1 0 0 1-2.4-1.48 9 9 0 0 1-1.65-2.06c-.17-.3 0-.46.13-.6s.3-.34.44-.51a2 2 0 0 0 .3-.5.55.55 0 0 0 0-.52c-.07-.15-.66-1.6-.9-2.18s-.48-.5-.66-.5h-.56a1.08 1.08 0 0 0-.79.37 3.3 3.3 0 0 0-1 2.45 5.7 5.7 0 0 0 1.2 3 13.1 13.1 0 0 0 5.05 4.45c.7.3 1.25.49 1.68.62a4 4 0 0 0 1.86.12 3 3 0 0 0 2-1.4 2.5 2.5 0 0 0 .17-1.41c-.07-.13-.27-.2-.56-.35zM12 2a10 10 0 0 0-8.6 15.07L2 22l5.07-1.33A10 10 0 1 0 12 2zm0 18.3a8.3 8.3 0 0 1-4.23-1.16l-.3-.18-3 .79.8-2.93-.2-.31A8.3 8.3 0 1 1 12 20.3z"/></svg>
+                </a>
+                <a href="https://instagram.com" aria-label="Siga-nos no Instagram">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+                </a>
+                <a href="https://facebook.com" aria-label="Curta nossa página no Facebook">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 9h3V6h-3a4 4 0 0 0-4 4v2H7v3h3v6h3v-6h2.5l.5-3H13v-2a1 1 0 0 1 1-1z"/></svg>
+                </a>
+              </div>
+            </div>
+
+            <div class="info-card" style="background:var(--branco-quente);">
+              <div class="info-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12c4 0 4-4 8-4s4 4 8 4M3 17c4 0 4-4 8-4s4 4 8 4"/></svg>
+                <span><strong>Estacionamento</strong>Convênio com estacionamento ao lado. Acesso fácil por transporte público.</span>
+              </div>
+            </div>
+          </aside>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <svg class="site-footer__sun" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="50" fill="#D9A441"/><g stroke="#D9A441" stroke-width="4" stroke-linecap="round"><line x1="100" y1="20" x2="100" y2="46"/><line x1="100" y1="154" x2="100" y2="180"/><line x1="20" y1="100" x2="46" y2="100"/><line x1="154" y1="100" x2="178" y2="100"/></g></svg>
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <span class="brand"><strong>Terra <span>Bela</span></strong></span>
+          <p>Um salão de beleza boho e acolhedor, onde cada cuidado é um ritual de afeto.</p>
+        </div>
+        <div class="footer__col"><h4>Navegação</h4><ul>
+          <li><a href="index.html">Início</a></li><li><a href="servicos.html">Serviços</a></li>
+          <li><a href="sobre.html">Sobre</a></li><li><a href="contato.html">Contato</a></li>
+        </ul></div>
+        <div class="footer__col"><h4>Serviços</h4><ul>
+          <li><a href="servicos.html">Cabelo</a></li><li><a href="servicos.html">Coloração Natural</a></li>
+          <li><a href="servicos.html">Estética</a></li><li><a href="servicos.html">Bem-estar</a></li>
+        </ul></div>
+        <div class="footer__col"><h4>Contato</h4><ul>
+          <li>Rua das Acácias, 240 — Jardim Sol Poente</li>
+          <li><a href="tel:+551133224455">(11) 3322-4455</a></li>
+          <li><a href="https://wa.me/5511999998888">WhatsApp: (11) 99999-8888</a></li>
+          <li><a href="https://instagram.com">@terrabela.salao</a></li>
+        </ul></div>
+      </div>
+      <div class="footer__bottom">
+        <span>© <span data-year>2026</span> Terra Bela. Todos os direitos reservados.</span>
+        <span>Feito com calor e carinho.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

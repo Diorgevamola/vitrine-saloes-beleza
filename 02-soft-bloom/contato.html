@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contato &amp; Agendamento — Florescer Studio</title>
+  <meta name="description" content="Agende seu horário no Florescer Studio. Endereço, horários, WhatsApp, Instagram e formulário de agendamento online.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container">
+      <a class="logo" href="index.html" aria-label="Florescer Studio — página inicial">
+        <svg class="flor-icone" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <g fill="#D98E73">
+            <ellipse cx="20" cy="9" rx="5.5" ry="8"/>
+            <ellipse cx="20" cy="31" rx="5.5" ry="8"/>
+            <ellipse cx="9" cy="20" rx="8" ry="5.5"/>
+            <ellipse cx="31" cy="20" rx="8" ry="5.5"/>
+          </g>
+          <circle cx="20" cy="20" r="5" fill="#E8B4B8"/>
+        </svg>
+        Florescer <span>Studio</span>
+      </a>
+
+      <nav aria-label="Navegação principal">
+        <ul class="nav-lista" id="menu">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="servicos.html">Serviços</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="contato.html" class="ativo" aria-current="page">Contato</a></li>
+          <li class="nav-cta"><a class="btn btn-primario" href="contato.html">Agendar</a></li>
+        </ul>
+      </nav>
+
+      <button class="hamburguer" aria-label="Abrir menu" aria-controls="menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <!-- PAGE HERO -->
+    <section class="page-hero">
+      <div class="blob flutua" style="width:240px;height:240px;background:radial-gradient(circle,#F4D8DA,transparent 70%);top:-50px;left:-30px;"></div>
+      <div class="blob flutua-lento" style="width:200px;height:200px;background:radial-gradient(circle,#CBD6C2,transparent 70%);bottom:-40px;right:-30px;"></div>
+      <div class="container">
+        <p class="breadcrumb"><a href="index.html">Início</a> · Contato</p>
+        <h1>Agende seu <span class="italico">momento</span></h1>
+        <p>Estamos prontas para receber você. Preencha o formulário ou fale com a gente pelo WhatsApp.</p>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section class="secao" style="padding-top:30px;">
+      <div class="container">
+        <div class="contato-grid">
+          <!-- INFORMAÇÕES -->
+          <div class="contato-info reveal">
+            <h2>Vamos <span class="italico">conversar</span>?</h2>
+            <p>Tire dúvidas, conheça nossos serviços ou simplesmente venha tomar um chá com a gente.</p>
+
+            <div class="info-bloco">
+              <div class="info-icone" aria-hidden="true">📍</div>
+              <div>
+                <h3>Endereço</h3>
+                <p>Rua das Camélias, 234 — Jardim Primavera<br>São Paulo / SP · CEP 04567-000</p>
+              </div>
+            </div>
+
+            <div class="info-bloco">
+              <div class="info-icone" style="background:#CBD6C2;" aria-hidden="true">🕊️</div>
+              <div>
+                <h3>Horários</h3>
+                <p>Terça a Sexta · 9h às 19h<br>Sábado · 9h às 17h<br>Domingo e Segunda · fechado</p>
+              </div>
+            </div>
+
+            <div class="info-bloco">
+              <div class="info-icone" style="background:#F6E3D7;" aria-hidden="true">💬</div>
+              <div>
+                <h3>WhatsApp &amp; Telefone</h3>
+                <p><a href="https://wa.me/5511999990000">(11) 99999-0000</a><br>Resposta rápida das 9h às 19h</p>
+              </div>
+            </div>
+
+            <div class="info-bloco">
+              <div class="info-icone" style="background:#EFE0E8;" aria-hidden="true">📷</div>
+              <div>
+                <h3>Instagram</h3>
+                <p><a href="https://instagram.com">@florescer.studio</a><br>Inspirações e novidades todos os dias</p>
+              </div>
+            </div>
+
+            <div class="contato-redes-botoes">
+              <a class="btn btn-primario" href="https://wa.me/5511999990000">Chamar no WhatsApp 💬</a>
+              <a class="btn btn-secundario" href="https://instagram.com">Seguir no Instagram</a>
+            </div>
+          </div>
+
+          <!-- FORMULÁRIO -->
+          <div class="form-card reveal atraso-1">
+            <svg class="petala flutua" style="top:-18px;right:24px;width:48px;" viewBox="0 0 40 40" aria-hidden="true"><ellipse cx="20" cy="20" rx="8" ry="16" fill="#E8B4B8" opacity="0.5"/></svg>
+
+            <form id="form-agendamento" novalidate>
+              <h2>Formulário de agendamento</h2>
+              <p class="form-sub">Preencha os dados e entraremos em contato para confirmar.</p>
+
+              <div class="form-grupo">
+                <label for="nome">Nome completo <span class="obrigatorio" aria-hidden="true">*</span></label>
+                <input type="text" id="nome" name="nome" autocomplete="name" placeholder="Como podemos te chamar?" required aria-required="true">
+                <span class="msg-erro" data-erro="nome" role="alert"></span>
+              </div>
+
+              <div class="form-linha">
+                <div class="form-grupo">
+                  <label for="telefone">Telefone <span class="obrigatorio" aria-hidden="true">*</span></label>
+                  <input type="tel" id="telefone" name="telefone" autocomplete="tel" inputmode="numeric" placeholder="(11) 99999-0000" required aria-required="true">
+                  <span class="msg-erro" data-erro="telefone" role="alert"></span>
+                </div>
+                <div class="form-grupo">
+                  <label for="data">Data desejada <span class="obrigatorio" aria-hidden="true">*</span></label>
+                  <input type="date" id="data" name="data" required aria-required="true">
+                  <span class="msg-erro" data-erro="data" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="form-grupo">
+                <label for="servico">Serviço <span class="obrigatorio" aria-hidden="true">*</span></label>
+                <select id="servico" name="servico" required aria-required="true">
+                  <option value="" disabled selected>Escolha um serviço…</option>
+                  <optgroup label="Cabelo">
+                    <option value="corte">Corte feminino + finalização</option>
+                    <option value="coloracao">Coloração completa</option>
+                    <option value="mechas">Mechas &amp; iluminado</option>
+                    <option value="hidratacao">Hidratação &amp; reconstrução</option>
+                  </optgroup>
+                  <optgroup label="Manicure &amp; Pedicure">
+                    <option value="manicure">Manicure tradicional</option>
+                    <option value="gel">Esmaltação em gel</option>
+                    <option value="pedicure">Pedicure spa</option>
+                    <option value="combo">Combo mãos + pés</option>
+                  </optgroup>
+                  <optgroup label="Estética Facial">
+                    <option value="limpeza">Limpeza de pele profunda</option>
+                    <option value="hidratacao-facial">Hidratação facial</option>
+                    <option value="led">Revitalização com LED</option>
+                  </optgroup>
+                  <optgroup label="Sobrancelhas">
+                    <option value="design">Design personalizado</option>
+                    <option value="henna">Design com henna</option>
+                    <option value="laminacao">Laminação</option>
+                  </optgroup>
+                </select>
+                <span class="msg-erro" data-erro="servico" role="alert"></span>
+              </div>
+
+              <div class="form-grupo">
+                <label for="mensagem">Mensagem <span style="color:var(--texto-claro);font-weight:400;">(opcional)</span></label>
+                <textarea id="mensagem" name="mensagem" placeholder="Conte-nos preferências de horário ou alguma observação…"></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primario btn-grande">Solicitar agendamento ✦</button>
+            </form>
+
+            <!-- MENSAGEM DE SUCESSO -->
+            <div class="form-sucesso" id="form-sucesso" role="status" aria-live="polite">
+              <div class="icone-sucesso" aria-hidden="true">🌸</div>
+              <h3>Recebemos seu pedido, <span id="nome-sucesso">querida</span>!</h3>
+              <p>Em breve entraremos em contato para confirmar o seu horário. Mal podemos esperar para receber você no Florescer Studio. 💛</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- MAPA -->
+        <div class="mapa-faixa reveal">
+          <iframe
+            title="Mapa da localização do Florescer Studio"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=-46.66%2C-23.57%2C-46.62%2C-23.54&amp;layer=mapnik"
+            loading="lazy"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="blob" style="width:300px;height:300px;background:radial-gradient(circle,rgba(232,180,184,0.15),transparent 70%);top:-80px;right:-60px;"></div>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-sobre">
+          <a class="logo" href="index.html">Florescer <span>Studio</span></a>
+          <p>Um refúgio de beleza e bem-estar feminino, onde cada cliente é tratada com carinho e exclusividade.</p>
+          <div class="footer-social">
+            <a href="https://instagram.com" aria-label="Instagram do Florescer Studio">📷</a>
+            <a href="https://wa.me/5511999990000" aria-label="WhatsApp do Florescer Studio">💬</a>
+            <a href="https://facebook.com" aria-label="Facebook do Florescer Studio">👍</a>
+          </div>
+        </div>
+        <div>
+          <h4>Navegação</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Início</a></li>
+            <li><a href="servicos.html">Serviços</a></li>
+            <li><a href="sobre.html">Sobre nós</a></li>
+            <li><a href="contato.html">Contato</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Serviços</h4>
+          <ul class="footer-links">
+            <li><a href="servicos.html">Cabelo</a></li>
+            <li><a href="servicos.html">Manicure &amp; Pedicure</a></li>
+            <li><a href="servicos.html">Estética Facial</a></li>
+            <li><a href="servicos.html">Sobrancelhas</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contato</h4>
+          <ul class="footer-contato">
+            <li><span class="ico" aria-hidden="true">📍</span> Rua das Camélias, 234 — Jardim Primavera, São Paulo/SP</li>
+            <li><span class="ico" aria-hidden="true">📞</span> <a href="tel:+5511999990000">(11) 99999-0000</a></li>
+            <li><span class="ico" aria-hidden="true">🕊️</span> Ter a Sáb · 9h às 19h</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-base">
+        <span>© <span data-ano>2024</span> Florescer Studio. Feito com carinho. 🌸</span>
+        <span>Modelo demonstrativo · Política de Privacidade</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contato & Agendamento — Barbearia Império</title>
+  <meta name="description" content="Agende seu horário na Barbearia Império. Preencha o formulário, escolha serviço e barbeiro. Veja endereço, horários, WhatsApp e Instagram." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@400;500;600;700&family=Barlow:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- HEADER -->
+  <header class="cabecalho">
+    <div class="container nav">
+      <a class="logo" href="index.html" aria-label="Barbearia Império — página inicial">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><line x1="20" y1="4" x2="8.12" y2="15.88"/><line x1="14.47" y1="14.48" x2="20" y2="20"/><line x1="8.12" y1="8.12" x2="12" y2="12"/></svg>
+        <span class="logo__txt">Império<small>Barbearia</small></span>
+      </a>
+      <nav class="nav__menu" aria-label="Navegação principal">
+        <ul class="nav__lista" id="nav-lista">
+          <li><a class="nav__link" href="index.html">Início</a></li>
+          <li><a class="nav__link" href="servicos.html">Serviços</a></li>
+          <li><a class="nav__link" href="sobre.html">Sobre</a></li>
+          <li><a class="nav__link" href="contato.html" aria-current="page">Contato</a></li>
+          <li class="nav__cta"><a class="btn btn--primario" href="#form-agendamento">Agendar horário</a></li>
+        </ul>
+      </nav>
+      <div class="nav__acoes">
+        <button class="hamburguer" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-lista"><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <!-- PÁGINA HERO -->
+    <section class="pagina-hero">
+      <div class="container pagina-hero__conteudo">
+        <nav class="breadcrumb" aria-label="Você está em">
+          <a href="index.html">Início</a> <span>/</span> Contato
+        </nav>
+        <h1>Agende seu Horário</h1>
+        <p>Preencha o formulário abaixo e garanta sua cadeira. Confirmamos por WhatsApp em poucos minutos.</p>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section class="secao" aria-labelledby="contato-titulo">
+      <div class="container contato-grid">
+        <!-- FORMULÁRIO -->
+        <div class="form-card reveal" id="form-agendamento-wrap">
+          <h2 id="contato-titulo">Solicitar agendamento</h2>
+          <p>Campos com <span style="color:var(--ambar-claro)">*</span> são obrigatórios.</p>
+
+          <form id="form-agendamento" novalidate>
+            <div class="form-grid">
+              <div class="campo campo--full">
+                <label for="nome">Nome completo <span class="req" aria-hidden="true">*</span></label>
+                <input type="text" id="nome" name="nome" placeholder="Ex.: João da Silva" autocomplete="name" aria-describedby="erro-nome" required />
+                <span class="campo__erro" id="erro-nome" role="alert"></span>
+              </div>
+
+              <div class="campo">
+                <label for="telefone">Telefone / WhatsApp <span class="req" aria-hidden="true">*</span></label>
+                <input type="tel" id="telefone" name="telefone" placeholder="(11) 99999-9999" autocomplete="tel" inputmode="tel" aria-describedby="erro-telefone" required />
+                <span class="campo__erro" id="erro-telefone" role="alert"></span>
+              </div>
+
+              <div class="campo">
+                <label for="data">Data desejada <span class="req" aria-hidden="true">*</span></label>
+                <input type="date" id="data" name="data" aria-describedby="erro-data" required />
+                <span class="campo__erro" id="erro-data" role="alert"></span>
+              </div>
+
+              <div class="campo">
+                <label for="servico">Serviço <span class="req" aria-hidden="true">*</span></label>
+                <select id="servico" name="servico" aria-describedby="erro-servico" required>
+                  <option value="">Selecione…</option>
+                  <option value="corte">Corte Clássico — R$ 45</option>
+                  <option value="barba">Barba Terapia — R$ 40</option>
+                  <option value="combo">Combo Imperador — R$ 75</option>
+                  <option value="pezinho">Pezinho & Contornos — R$ 20</option>
+                  <option value="tratamento">Tratamento Capilar — R$ 60</option>
+                  <option value="kids">Corte Kids — R$ 35</option>
+                </select>
+                <span class="campo__erro" id="erro-servico" role="alert"></span>
+              </div>
+
+              <div class="campo">
+                <label for="barbeiro">Barbeiro <span class="req" aria-hidden="true">*</span></label>
+                <select id="barbeiro" name="barbeiro" aria-describedby="erro-barbeiro" required>
+                  <option value="">Selecione…</option>
+                  <option value="qualquer">Tanto faz — o primeiro disponível</option>
+                  <option value="antonio">Antônio Rangel — Navalha</option>
+                  <option value="diego">Diego Martins — Degradê</option>
+                  <option value="bruno">Bruno Vieira — Clássico</option>
+                  <option value="leo">Léo Andrade — Barba</option>
+                </select>
+                <span class="campo__erro" id="erro-barbeiro" role="alert"></span>
+              </div>
+
+              <div class="campo campo--full">
+                <label for="mensagem">Observações (opcional)</label>
+                <textarea id="mensagem" name="mensagem" placeholder="Conte qual estilo você quer, horário de preferência, etc."></textarea>
+              </div>
+            </div>
+
+            <button class="btn btn--primario btn--bloco" type="submit">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4 20-7Z"/></svg>
+              Enviar pedido de agendamento
+            </button>
+          </form>
+
+          <div class="form-sucesso" id="form-sucesso" role="status" aria-live="polite">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            <strong>Pedido recebido<span data-nome-cliente></span>!</strong>
+            <p>Recebemos sua solicitação. Em breve confirmamos o horário pelo WhatsApp. Até já! ✂️</p>
+          </div>
+        </div>
+
+        <!-- INFO -->
+        <aside class="info-card reveal" data-delay="1" aria-label="Informações de contato">
+          <h2>Onde nos encontrar</h2>
+          <ul class="info-lista">
+            <li>
+              <span class="info-lista__icone" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>
+              <div><strong>Endereço</strong><span>Rua dos Barbeiros, 187 — Centro<br />São Paulo / SP · CEP 01000-000</span></div>
+            </li>
+            <li>
+              <span class="info-lista__icone" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm5.5 13.05c-.23.65-1.34 1.24-1.84 1.31-.5.06-1.02.09-1.65-.11-.38-.12-.87-.28-1.5-.55-2.64-1.14-4.36-3.79-4.49-3.97-.13-.18-1.07-1.42-1.07-2.71 0-1.29.68-1.92.92-2.18.24-.26.52-.33.69-.33h.5c.16 0 .38-.02.58.45.21.5.71 1.73.77 1.85.06.12.1.26.02.42-.09.16-.13.26-.25.4-.12.14-.26.32-.37.43-.12.12-.25.26-.11.5.14.25.64 1.07 1.38 1.73.95.84 1.75 1.11 2 1.23.25.12.4.1.54-.06.14-.16.62-.72.78-.97.16-.25.32-.21.55-.13.23.09 1.44.68 1.69.81.25.12.41.18.47.28.06.11.06.6-.17 1.25Z"/></svg></span>
+              <div><strong>WhatsApp</strong><a href="https://wa.me/5511999990000" target="_blank" rel="noopener">(11) 99999-0000</a></div>
+            </li>
+            <li>
+              <span class="info-lista__icone" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg></span>
+              <div><strong>Telefone fixo</strong><a href="tel:+551133334444">(11) 3333-4444</a></div>
+            </li>
+            <li>
+              <span class="info-lista__icone" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><line x1="17.5" y1="6.5" x2="17.5" y2="6.5"/></svg></span>
+              <div><strong>Instagram</strong><a href="https://instagram.com" target="_blank" rel="noopener">@barbeariaimperio</a></div>
+            </li>
+          </ul>
+
+          <div class="horarios">
+            <h3>Horário de funcionamento</h3>
+            <div class="horarios__linha"><span>Segunda</span><span>Fechado</span></div>
+            <div class="horarios__linha"><span>Terça a Sexta</span><span>09h — 20h</span></div>
+            <div class="horarios__linha"><span>Sábado</span><span>09h — 18h</span></div>
+            <div class="horarios__linha horarios__linha--fechado"><span>Domingo</span><span>Fechado</span></div>
+          </div>
+
+          <a class="btn btn--ghost btn--bloco" style="margin-top:1.6rem;" href="https://wa.me/5511999990000" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="width:20px;height:20px;"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Z"/></svg>
+            Falar no WhatsApp
+          </a>
+        </aside>
+      </div>
+
+      <!-- MAPA -->
+      <div class="container">
+        <div class="mapa-box reveal" data-delay="1">
+          <iframe
+            title="Mapa da localização da Barbearia Império"
+            src="https://www.google.com/maps?q=Avenida+Paulista,+São+Paulo&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="rodape">
+    <div class="container">
+      <div class="rodape__grid">
+        <div class="rodape__col">
+          <a class="logo" href="index.html" aria-label="Barbearia Império">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><line x1="20" y1="4" x2="8.12" y2="15.88"/><line x1="14.47" y1="14.48" x2="20" y2="20"/><line x1="8.12" y1="8.12" x2="12" y2="12"/></svg>
+            <span class="logo__txt">Império<small>Barbearia</small></span>
+          </a>
+          <p>Tradição, navalha e estilo masculino desde 2009. Onde cada homem é tratado como rei.</p>
+          <div class="rodape__redes">
+            <a href="https://instagram.com" aria-label="Instagram da Barbearia Império" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><line x1="17.5" y1="6.5" x2="17.5" y2="6.5"/></svg></a>
+            <a href="https://wa.me/5511999990000" aria-label="WhatsApp da Barbearia Império" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.24-8.24 8.24Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.48-1.38-1.73-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.56-1.35-.77-1.85-.2-.48-.4-.42-.56-.43h-.48c-.16 0-.43.06-.65.31-.22.25-.86.84-.86 2.05s.88 2.38 1 2.54c.12.16 1.73 2.64 4.2 3.7.59.25 1.04.4 1.4.52.59.18 1.12.16 1.54.1.47-.07 1.47-.6 1.68-1.18.2-.58.2-1.07.14-1.18-.06-.1-.22-.16-.47-.28Z"/></svg></a>
+          </div>
+        </div>
+        <div class="rodape__col">
+          <h4>Navegação</h4>
+          <nav class="rodape__links" aria-label="Links do rodapé">
+            <a href="index.html">Início</a><a href="servicos.html">Serviços</a><a href="sobre.html">Sobre nós</a><a href="contato.html">Contato</a>
+          </nav>
+        </div>
+        <div class="rodape__col">
+          <h4>Serviços</h4>
+          <nav class="rodape__links" aria-label="Serviços">
+            <a href="servicos.html">Corte de cabelo</a><a href="servicos.html">Barba terapia</a><a href="servicos.html">Combo Imperador</a><a href="servicos.html">Tratamentos</a>
+          </nav>
+        </div>
+        <div class="rodape__col">
+          <h4>Contato</h4>
+          <ul class="rodape__contato">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg> Rua dos Barbeiros, 187 — Centro, São Paulo/SP</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg> <a href="tel:+551133334444">(11) 3333-4444</a></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> Ter a Sáb · 09h às 20h</li>
+          </ul>
+        </div>
+      </div>
+      <div class="rodape__base">
+        <p>&copy; <span data-ano>2025</span> Barbearia Império. Todos os direitos reservados.</p>
+        <p>Feito com orgulho — modelo de demonstração.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
